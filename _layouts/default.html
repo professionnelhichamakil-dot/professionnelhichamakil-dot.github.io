@@ -1,0 +1,39 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign s = t[page.section] -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}" dir="{{ t.dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ s.meta_title }}</title>
+  <meta name="description" content="{{ s.meta_description | default: t.home.meta_description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {%- assign route = site.data.routes[page.section] %}
+  <link rel="alternate" hreflang="fr" href="{{ site.url }}{{ route }}">
+  <link rel="alternate" hreflang="ar" href="{{ site.url }}/ar{{ route }}">
+  <meta property="og:title" content="{{ s.meta_title }}">
+  <meta property="og:description" content="{{ s.meta_description | default: t.home.meta_description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a1530">
+  <link rel="icon" href="/assets/img/logo-96.webp">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="page-{{ page.section }}">
+  <div class="bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="grid"></span></div>
+  {% include header.html %}
+  <main>
+    {{ content }}
+  </main>
+  <footer class="footer">
+    <p>© {{ site.time | date: "%Y" }} {{ t.name }} · {{ t.footer }}</p>
+    <p class="footer-links"><a href="{{ site.linkedin }}" rel="noopener">LinkedIn</a> · <a href="{{ site.github }}" rel="noopener">GitHub</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

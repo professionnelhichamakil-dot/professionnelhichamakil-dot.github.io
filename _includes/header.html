@@ -1,0 +1,13 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign r = site.data.routes -%}
+<header class="header">
+  <a class="brand" href="{{ t.prefix }}/"><img class="logo" src="/assets/img/logo-96.webp" alt="" width="40" height="40"><span>{{ t.name }}</span></a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav class="nav">
+    {%- assign keys = "cv,portfolio,services,shop,contact" | split: "," -%}
+    {%- for key in keys %}
+    <a href="{{ t.prefix }}{{ r[key] }}"{% if page.section == key %} aria-current="page"{% endif %}>{{ t.nav[key] }}</a>
+    {%- endfor %}
+    <a class="lang" href="{{ t.other_lang_prefix }}{{ r[page.section] }}" hreflang="{% if page.lang == 'fr' %}ar{% else %}fr{% endif %}">{{ t.other_lang_label }}</a>
+  </nav>
+</header>

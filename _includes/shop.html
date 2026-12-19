@@ -1,0 +1,3 @@
+{%- assign t = site.data[page.lang] -%}{%- assign s = t.shop -%}
+<section class="page-head center"><span class="door-icon big">🛍️</span><h1>{{ s.title }}</h1><p class="lead">{{ s.lead }}</p>
+<a class="btn" href="mailto:{{ site.email }}?subject={{ s.notify | url_encode }}">{{ s.notify }}</a></section>
