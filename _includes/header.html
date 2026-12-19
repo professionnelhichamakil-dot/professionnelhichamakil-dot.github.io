@@ -1,7 +1,7 @@
 {%- assign t = site.data[page.lang] -%}
 {%- assign r = site.data.routes -%}
 <header class="header">
-  <a class="brand" href="{{ t.prefix }}/"><span class="logo">HA</span><span>Hicham AKIL</span></a>
+  <a class="brand" href="{{ t.prefix }}/"><span class="logo">HA</span><span>{{ t.name }}</span></a>
   <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
   <nav class="nav">
     {%- assign keys = "cv,portfolio,services,shop,contact" | split: "," -%}

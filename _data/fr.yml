@@ -2,6 +2,7 @@
 # Pour modifier le site, changez simplement les textes ci-dessous.
 dir: ltr
 prefix: ""          # les pages françaises sont à la racine du site
+name: "Hicham AKIL"
 other_lang_label: "العربية"
 other_lang_prefix: "/ar"
 
@@ -20,7 +21,7 @@ home:
   title: "Bienvenue, je suis Hicham AKIL"
   lead: "J'aide les entreprises à transformer leurs données en décisions claires : tableaux de bord Power BI, automatisation du reporting et agents IA."
   stats:
-    - value: "15+"
+    - value: "16+"
       label: "ans d'expérience terrain"
     - value: "-75 %"
       label: "de temps de reporting"
@@ -57,7 +58,7 @@ cv:
   location: "Rabat-Témara, Maroc"
   download: "Télécharger le CV (PDF)"
   profile_title: "Profil"
-  profile: "Plus de 10 ans d'expérience en analyse de données et en reporting. Je transforme des données complexes en informations exploitables pour la décision stratégique, avec Power BI, Domo et SQL, et j'intègre l'intelligence artificielle (agents IA) pour gagner en efficacité et piloter les KPIs."
+  profile: "Plus de 16 ans d'expérience, dont plus de 10 ans en analyse de données et en reporting. Je transforme des données complexes en informations exploitables pour la décision stratégique, avec Power BI, Domo et SQL, et j'intègre l'intelligence artificielle (agents IA) pour gagner en efficacité et piloter les KPIs."
   skills_title: "Compétences"
   skills:
     - name: "Data Viz & BI"
