@@ -4,4 +4,4 @@
   <article class="card offer"><span class="door-icon">{{ o.icon }}</span><h2>{{ o.title }}</h2><p>{{ o.text }}</p>
   <div class="offer-foot"><span class="price">{{ s.price_label }}</span><a class="btn" href="{{ t.prefix }}/contact/?sujet={{ o.title | url_encode }}">{{ s.cta }}</a></div></article>{% endfor %}
 </div>
-<section class="card hire"><h2>{{ s.hire_title }}</h2><p>{{ s.hire_text }}</p><a class="btn ghost" href="{{ t.prefix }}/cv/">{{ t.nav.cv }} →</a></section>
+<section class="card hire"><h2>{{ s.hire_title }}</h2><p>{{ s.hire_text }}</p><a class="btn ghost" href="{{ t.prefix }}/cv/">{{ t.nav.cv }} {% if t.dir == 'rtl' %}←{% else %}→{% endif %}</a></section>

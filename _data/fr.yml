@@ -122,6 +122,11 @@ portfolio:
   lead: "Une sélection de réalisations. D'autres tableaux de bord arrivent bientôt."
   open: "Ouvrir l'outil"
   projects:
+    - title: "Dashboard vitrine : centre de relation client"
+      tag: "Démo interactive · Données fictives"
+      text: "Tableau de bord interactif de pilotage : volumes, taux de service, durée de traitement et satisfaction, filtrables par période et par site."
+      link: /portfolio/dashboard/
+      open: "Voir la démo"
     - title: "Système de reporting automatisé"
       tag: "Power BI · SQL · SSAS"
       text: "Refonte de la chaîne de reporting d'un grand centre de relation client : collecte automatisée, modèles SSAS optimisés et tableaux de bord Power BI. Résultat : 75 % de temps gagné et 30 à 35 % d'erreurs en moins."
@@ -174,5 +179,36 @@ contact:
   linkedin: "LinkedIn"
   github: "GitHub"
   mail_subject: "Demande depuis hichamakil.ma"
+
+dashboard:
+  meta_title: "Dashboard vitrine : pilotage d'un centre de relation client | Hicham AKIL"
+  meta_description: "Démonstration interactive d'un tableau de bord de pilotage : volumes, taux de service, durée de traitement et satisfaction, avec des données fictives."
+  back: "← Retour au portfolio"
+  title: "Pilotage d'un centre de relation client"
+  lead: "Démonstration interactive du type de tableau de bord que je conçois pour mes clients. Choisissez une période et un site pour voir les indicateurs se mettre à jour."
+  fictive: "Données fictives, générées pour la démonstration"
+  period: "Période"
+  periods: { "3": "3 mois", "6": "6 mois", "12": "12 mois" }
+  site: "Site"
+  all_sites: "Tous les sites"
+  sites: ["Rabat", "Casablanca", "Fès", "Tanger"]
+  months: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+  kpi_calls: "Appels traités"
+  kpi_sla: "Taux de service (80/20)"
+  kpi_aht: "Durée moyenne de traitement"
+  kpi_csat: "Satisfaction client"
+  vs_prev: "vs période précédente"
+  target: "Objectif"
+  chart_volume: "Appels traités par mois"
+  chart_sla: "Taux de service par site"
+  table_show: "Voir les données en tableau"
+  table_hide: "Masquer le tableau"
+  col_month: "Mois"
+  col_site: "Site"
+  unit_min: "min"
+  unit_pt: "pt"
+  cta_title: "Vous voulez le même pour votre activité ?"
+  cta_text: "Je conçois ce type de tableau de bord sur Power BI ou en application web, branché sur vos propres données."
+  cta_button: "Demander un devis"
 
 footer: "Tous droits réservés."

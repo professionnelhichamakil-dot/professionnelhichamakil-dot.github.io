@@ -1,0 +1,33 @@
+{%- assign t = site.data[page.lang] -%}{%- assign d = t.dashboard -%}
+<section class="page-head">
+  <a class="back" href="{{ t.prefix }}/portfolio/">{{ d.back }}</a>
+  <h1>{{ d.title }}</h1>
+  <p class="lead">{{ d.lead }}</p>
+  <p class="fictive">ⓘ {{ d.fictive }}</p>
+</section>
+<div class="dash" id="dash">
+  <div class="dash-filters">
+    <label>{{ d.period }}
+      <select id="f-period">{% for p in d.periods %}<option value="{{ p[0] }}"{% if p[0] == "12" %} selected{% endif %}>{{ p[1] }}</option>{% endfor %}</select>
+    </label>
+    <label>{{ d.site }}
+      <select id="f-site"><option value="all">{{ d.all_sites }}</option>{% for s in d.sites %}<option value="{{ forloop.index0 }}">{{ s }}</option>{% endfor %}</select>
+    </label>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_calls }}</span><strong id="k-calls">–</strong><span class="kpi-delta" id="d-calls"></span></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_sla }}</span><strong id="k-sla">–</strong><span class="kpi-delta" id="d-sla"></span></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_aht }}</span><strong id="k-aht">–</strong><span class="kpi-delta" id="d-aht"></span></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_csat }}</span><strong id="k-csat">–</strong><span class="kpi-delta" id="d-csat"></span></div>
+  </div>
+  <div class="charts">
+    <figure class="card chart"><figcaption>{{ d.chart_volume }}</figcaption><div class="chart-box" id="c-volume"></div></figure>
+    <figure class="card chart"><figcaption>{{ d.chart_sla }}</figcaption><div class="chart-box" id="c-sla"></div></figure>
+  </div>
+  <button class="btn ghost" id="t-toggle" type="button" aria-expanded="false">{{ d.table_show }}</button>
+  <div class="card table-wrap" id="t-wrap" hidden><table id="t-data"></table></div>
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+</div>
+<section class="card hire"><h2>{{ d.cta_title }}</h2><p>{{ d.cta_text }}</p><a class="btn" href="{{ t.prefix }}/contact/?sujet={{ d.title | url_encode }}">{{ d.cta_button }}</a></section>
+<script>window.DASH_T = {{ d | jsonify }}; window.DASH_LANG = "{{ page.lang }}";</script>
+<script src="/assets/js/dashboard.js" defer></script>
