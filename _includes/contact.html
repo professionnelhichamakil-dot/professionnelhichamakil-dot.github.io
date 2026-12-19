@@ -1,0 +1,8 @@
+{%- assign t = site.data[page.lang] -%}{%- assign c = t.contact -%}
+<section class="page-head"><h1>{{ c.title }}</h1><p class="lead">{{ c.lead }}</p></section>
+<div class="cards contact">
+  <a class="card door" data-mail href="mailto:{{ site.email }}?subject={{ c.mail_subject | url_encode }}"><span class="door-icon">✉️</span><h2>{{ c.email }}</h2><p dir="ltr">{{ site.email }}</p></a>
+  <a class="card door" href="https://wa.me/{{ site.whatsapp }}" rel="noopener"><span class="door-icon">💬</span><h2>{{ c.whatsapp }}</h2><p dir="ltr">{{ site.phone }}</p></a>
+  <a class="card door" href="{{ site.linkedin }}" rel="noopener"><span class="door-icon">💼</span><h2>{{ c.linkedin }}</h2><p dir="ltr">in/hichamakil2203</p></a>
+  <a class="card door" href="{{ site.github }}" rel="noopener"><span class="door-icon">🧑‍💻</span><h2>{{ c.github }}</h2><p dir="ltr">professionnelhichamakil-dot</p></a>
+</div>

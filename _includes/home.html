@@ -1,0 +1,22 @@
+{%- assign t = site.data[page.lang] -%}{%- assign h = t.home -%}{%- assign r = site.data.routes -%}
+<section class="hero">
+  <p class="kicker">{{ h.kicker }}</p>
+  <h1>{{ h.title }}</h1>
+  <p class="lead">{{ h.lead }}</p>
+  <ul class="stats">
+    {%- for st in h.stats %}<li><strong>{{ st.value }}</strong><span>{{ st.label }}</span></li>{% endfor %}
+  </ul>
+</section>
+<section class="doors-wrap">
+  <h2 class="choose">{{ h.choose }}</h2>
+  <div class="doors">
+    {%- for d in h.doors %}
+    <a class="door{% if d.soon %} soon{% endif %}" href="{{ t.prefix }}{{ r[d.key] }}" style="--i:{{ forloop.index0 }}">
+      <span class="door-icon">{{ d.icon }}</span>
+      <h3>{{ d.title }}</h3>
+      <p>{{ d.text }}</p>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>

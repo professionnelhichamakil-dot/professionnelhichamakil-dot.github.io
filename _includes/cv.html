@@ -1,0 +1,22 @@
+{%- assign t = site.data[page.lang] -%}{%- assign c = t.cv -%}
+<section class="page-head">
+  <h1>{{ c.title }}</h1>
+  <p class="lead">{{ c.headline }}</p>
+  <p class="muted">📍 {{ c.location }}</p>
+  <a class="btn" href="{{ site.cv_pdf }}" download>⬇ {{ c.download }}</a>
+</section>
+<section class="card"><h2>{{ c.profile_title }}</h2><p>{{ c.profile }}</p></section>
+<section class="card"><h2>{{ c.skills_title }}</h2>
+  <div class="skills">{% for g in c.skills %}<div><h3>{{ g.name }}</h3><ul class="chips">{% for i in g.items %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endfor %}</div>
+</section>
+<section class="card"><h2>{{ c.experience_title }}</h2>
+  <ol class="timeline">{% for e in c.experience %}
+    <li><div class="tl-head"><h3>{{ e.role }}</h3><span class="period">{{ e.period }}</span></div>
+      <p class="muted">{{ e.company }}</p>
+      <ul>{% for p in e.points %}<li>{{ p }}</li>{% endfor %}</ul></li>{% endfor %}
+  </ol>
+</section>
+<div class="two">
+  <section class="card"><h2>{{ c.education_title }}</h2><ul class="plain">{% for e in c.education %}<li><strong>{{ e.title }}</strong><br><span class="muted">{{ e.place }}</span></li>{% endfor %}</ul></section>
+  <section class="card"><h2>{{ c.certs_title }}</h2><ul class="plain">{% for e in c.certs %}<li>{{ e.name }}{% if e.file %} · <a href="{{ e.file }}">{{ c.see_cert }}</a>{% endif %}</li>{% endfor %}</ul></section>
+</div>

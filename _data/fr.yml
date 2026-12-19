@@ -1,0 +1,177 @@
+# Textes du site en français.
+# Pour modifier le site, changez simplement les textes ci-dessous.
+dir: ltr
+prefix: ""          # les pages françaises sont à la racine du site
+other_lang_label: "العربية"
+other_lang_prefix: "/ar"
+
+nav:
+  home: Accueil
+  cv: Parcours & CV
+  portfolio: Portfolio
+  services: Services
+  shop: Boutique
+  contact: Contact
+
+home:
+  meta_title: "Hicham AKIL | Expert Business Intelligence & Data Analytics"
+  meta_description: "Expert BI et Data Analyst à Rabat : tableaux de bord Power BI, automatisation du reporting, SQL et agents IA. Missions, conseil et formation."
+  kicker: "Business Intelligence · Data · IA"
+  title: "Bienvenue, je suis Hicham AKIL"
+  lead: "J'aide les entreprises à transformer leurs données en décisions claires : tableaux de bord Power BI, automatisation du reporting et agents IA."
+  stats:
+    - value: "15+"
+      label: "ans d'expérience terrain"
+    - value: "-75 %"
+      label: "de temps de reporting"
+    - value: "FR · AR · EN"
+      label: "langues de travail"
+  choose: "Par où voulez-vous commencer ?"
+  doors:
+    - key: cv
+      icon: "📄"
+      title: "Parcours & CV"
+      text: "Mon expérience, mes compétences et mes certifications."
+    - key: portfolio
+      icon: "📊"
+      title: "Portfolio"
+      text: "Des projets concrets : outils, tableaux de bord, automatisations."
+    - key: services
+      icon: "🚀"
+      title: "Services"
+      text: "Audit BI, tableaux de bord, automatisation, formation."
+    - key: shop
+      icon: "🛍️"
+      title: "Boutique"
+      text: "Modèles et outils prêts à l'emploi. Bientôt disponible."
+      soon: true
+    - key: contact
+      icon: "✉️"
+      title: "Me contacter"
+      text: "Une mission, un poste, une question ? Parlons-en."
+
+cv:
+  meta_title: "Parcours & CV | Hicham AKIL"
+  title: "Parcours & CV"
+  headline: "Expert Business Intelligence & Data Analytics | Power BI | SQL | AI Agents"
+  location: "Rabat-Témara, Maroc"
+  download: "Télécharger le CV (PDF)"
+  profile_title: "Profil"
+  profile: "Plus de 10 ans d'expérience en analyse de données et en reporting. Je transforme des données complexes en informations exploitables pour la décision stratégique, avec Power BI, Domo et SQL, et j'intègre l'intelligence artificielle (agents IA) pour gagner en efficacité et piloter les KPIs."
+  skills_title: "Compétences"
+  skills:
+    - name: "Data Viz & BI"
+      items: ["Power BI (DAX, M)", "Domo", "Tableaux de bord & KPIs", "Power Query / Power Pivot"]
+    - name: "Intelligence artificielle"
+      items: ["AI Agents", "Agentic AI", "Prompt Engineering"]
+    - name: "Bases de données & ETL"
+      items: ["SQL Server", "NoSQL", "Hadoop", "Tabular Editor", "DAX Studio", "Scripts ETL"]
+    - name: "Outils & automatisation"
+      items: ["Excel avancé (macros, TCD)", "Python", "PowerShell", "Power Automate"]
+    - name: "Langues"
+      items: ["Arabe (maternel)", "Français (courant)", "Anglais (professionnel)"]
+  experience_title: "Expériences"
+  experience:
+    - role: "Sr. Technical Representative, MIS & Data Analytics"
+      company: "Concentrix, Rabat"
+      period: "Avr. 2024 – Mai 2026"
+      points:
+        - "Pilotage des systèmes d'information décisionnels (MIS) et analyses de données stratégiques."
+        - "Optimisation continue des workflows ETL et fiabilisation de la production des rapports critiques."
+    - role: "Senior Data Analyst"
+      company: "Webhelp Enterprise, Maroc"
+      period: "Janv. 2017 – Avr. 2024"
+      points:
+        - "Conception d'un système de reporting qui a réduit de 75 % le temps de collecte et de traitement des données."
+        - "Management d'une équipe de chargés de reporting."
+        - "Présentation hebdomadaire et mensuelle des recommandations au top management."
+        - "Rapports interactifs Power BI et optimisation des modèles SSAS (Tabular Editor, DAX Studio)."
+        - "Extraction SQL avancée et automatisation, réduisant les erreurs de saisie de 30 à 35 %."
+    - role: "Chargé de Pilotage de Flux"
+      company: "Webhelp, Rabat"
+      period: "Avr. 2015 – Déc. 2016"
+      points:
+        - "Analyse en temps réel des indicateurs de production."
+        - "Harmonisation des reportings inter-départements et fiabilisation des KPIs."
+    - role: "Conseiller Client / Service Technique"
+      company: "Webhelp, Rabat"
+      period: "Janv. 2010 – Mars 2015"
+      points:
+        - "Support technique pour de grands comptes (Bouygues Telecom, SFR, Ciel & SAGE) dans le respect des SLA."
+  education_title: "Formation"
+  education:
+    - title: "BTS en Développement Informatique"
+      place: "MIAGE, Rabat"
+    - title: "Enseignement supérieur"
+      place: "Université Mohammed V – Souissi, Rabat (2011 – 2013)"
+  certs_title: "Certifications"
+  certs:
+    - name: "Data Analysis Using Python (IBM, 2026)"
+      file: /certificats/Data_Analysis_Using_Python.pdf
+    - name: "Data Visualization Using Python (IBM, 2026)"
+      file: /certificats/Data_Visualization_Using_Python.pdf
+    - name: "Make Agentic AI Work for You (IBM)"
+    - name: "DOMO BI Developer"
+    - name: "Big Data Foundations Level 1 (IBM)"
+  see_cert: "Voir"
+
+portfolio:
+  meta_title: "Portfolio | Hicham AKIL"
+  title: "Portfolio"
+  lead: "Une sélection de réalisations. D'autres tableaux de bord arrivent bientôt."
+  open: "Ouvrir l'outil"
+  projects:
+    - title: "Système de reporting automatisé"
+      tag: "Power BI · SQL · SSAS"
+      text: "Refonte de la chaîne de reporting d'un grand centre de relation client : collecte automatisée, modèles SSAS optimisés et tableaux de bord Power BI. Résultat : 75 % de temps gagné et 30 à 35 % d'erreurs en moins."
+    - title: "Kanban de pilotage (WFM)"
+      tag: "Outil web · Organisation"
+      text: "Tableau Kanban pour une équipe reporting : priorités P0/P1/P2, limite de travail en cours, export, sauvegarde automatique hors ligne."
+      link: /kanban/
+    - title: "Détecteur de doublons"
+      tag: "Outil web · Qualité des données"
+      text: "Petit outil pour repérer rapidement les doublons dans un fichier de données avant analyse."
+      link: /kanban/Doublons_Detector.html
+
+services:
+  meta_title: "Services | Hicham AKIL"
+  title: "Services"
+  lead: "Des offres claires pour les entreprises qui veulent mieux piloter leur activité grâce à leurs données."
+  cta: "Demander un devis"
+  price_label: "Sur devis"
+  offers:
+    - icon: "🔍"
+      title: "Audit BI & données"
+      text: "État des lieux de vos rapports, de vos sources et de vos KPIs, avec un plan d'action concret."
+    - icon: "📊"
+      title: "Tableaux de bord Power BI"
+      text: "Conception de tableaux de bord clairs et fiables, du modèle de données jusqu'à la mise en ligne."
+    - icon: "⚙️"
+      title: "Automatisation du reporting"
+      text: "SQL, Power Automate, Python : vos rapports se mettent à jour tout seuls, sans copier-coller."
+    - icon: "🤖"
+      title: "Agents IA pour l'entreprise"
+      text: "Mise en place d'assistants IA qui répondent, résument et analysent vos données."
+    - icon: "🎓"
+      title: "Formation"
+      text: "Formation Power BI, Excel avancé et IA pour vos équipes, en français ou en arabe."
+  hire_title: "Vous recrutez ?"
+  hire_text: "Je suis aussi ouvert aux postes et missions en Data / BI, sur site au Maroc ou à distance."
+
+shop:
+  meta_title: "Boutique | Hicham AKIL"
+  title: "Boutique"
+  lead: "Bientôt : des modèles Power BI, des outils de pilotage et des guides prêts à l'emploi."
+  notify: "Être prévenu du lancement"
+
+contact:
+  meta_title: "Contact | Hicham AKIL"
+  title: "Parlons de votre projet"
+  lead: "Une mission, un poste ou une simple question ? Choisissez le moyen qui vous convient, je réponds rapidement."
+  email: "E-mail"
+  whatsapp: "WhatsApp"
+  linkedin: "LinkedIn"
+  github: "GitHub"
+  mail_subject: "Demande depuis hichamakil.ma"
+
+footer: "Tous droits réservés."
