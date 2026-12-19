@@ -1,0 +1,35 @@
+{%- assign t = site.data[page.lang] -%}{%- assign d = site.data.etude[page.lang] -%}
+<section class="page-head">
+  <a class="back" href="{{ t.prefix }}/portfolio/">{{ d.back }}</a>
+  <h1>{{ d.title }}</h1>
+  <p class="lead">{{ d.lead }}</p>
+  <p class="fictive">ⓘ {{ d.fictive }}</p>
+</section>
+<div class="two">
+  <section class="card"><h2>{{ d.context_title }}</h2><p>{{ d.context }}</p></section>
+  <section class="card"><h2>{{ d.goals_title }}</h2><ul class="checks">{% for g in d.goals %}<li>{{ g }}</li>{% endfor %}</ul></section>
+</div>
+<section class="card"><h2>{{ d.steps_title }}</h2>
+  <ol class="steps">{% for s in d.steps %}<li><span class="step-n">{{ forloop.index }}</span><div><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div></li>{% endfor %}</ol>
+</section>
+<section class="card"><h2>{{ d.stories_title }}</h2>
+  <div class="table-wrap"><table><thead><tr>{% for c in d.stories_cols %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for r in d.stories %}<tr>{% for c in r %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+</section>
+<section class="card"><h2>{{ d.kpis_title }}</h2>
+  <div class="table-wrap"><table class="wrap"><thead><tr>{% for c in d.kpis_cols %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for r in d.kpis %}<tr>{% for c in r %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+</section>
+<section class="card"><h2>{{ d.model_title }}</h2>
+  <div class="star">
+    <div class="dim d1">{{ d.dims[0] }}</div><div class="dim d2">{{ d.dims[1] }}</div>
+    <div class="fact"><strong>{{ d.fact }}</strong><span>{{ d.fact_fields }}</span></div>
+    <div class="dim d3">{{ d.dims[2] }}</div><div class="dim d4">{{ d.dims[3] }}</div>
+  </div>
+</section>
+<section class="card"><h2>{{ d.results_title }}</h2>
+  <ul class="stats left">{% for r in d.results %}<li><strong>{{ r.value }}</strong><span>{{ r.label }}</span></li>{% endfor %}</ul>
+  <p class="muted small">{{ d.results_note }}</p>
+</section>
+<section class="card hire"><h2>{{ d.final_title }}</h2><p>{{ d.final_text }}</p><a class="btn" href="{{ t.prefix }}/portfolio/dashboard/">{{ d.final_button }} {% if t.dir == 'rtl' %}←{% else %}→{% endif %}</a></section>
+<section class="card"><h2>{{ d.cta_title }}</h2><p>{{ d.cta_text }}</p><a class="btn ghost" href="{{ t.prefix }}/contact/?sujet={{ d.title | url_encode }}">{{ d.cta_button }}</a></section>

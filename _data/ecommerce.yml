@@ -1,0 +1,74 @@
+fr:
+  meta_title: "Analyse des ventes e-commerce Maroc | Hicham AKIL"
+  meta_description: "Démo interactive : chiffre d'affaires, marge, panier moyen, performance par région et segmentation RFM d'un site e-commerce marocain, avec des données fictives."
+  back: "← Retour au portfolio"
+  title: "Analyse des ventes e-commerce Maroc"
+  lead: "Une année de ventes d'une boutique en ligne marocaine : où se fait le chiffre d'affaires, quels clients fidéliser, et quelles actions lancer. Choisissez une période et une catégorie."
+  fictive: "Données fictives, générées pour la démonstration"
+  period: "Période"
+  periods: [["all", "Année 2026"], ["0", "1er trimestre"], ["1", "2e trimestre"], ["2", "3e trimestre"], ["3", "4e trimestre"]]
+  category: "Catégorie"
+  all_cats: "Toutes les catégories"
+  cats: ["Électronique", "Mode", "Maison", "Beauté"]
+  regions: ["Casablanca-Settat", "Rabat-Salé-Kénitra", "Marrakech-Safi", "Fès-Meknès", "Tanger-Tétouan", "Souss-Massa"]
+  months: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+  currency: "MAD"
+  kpi_ca: "Chiffre d'affaires"
+  kpi_margin: "Taux de marge"
+  kpi_basket: "Panier moyen"
+  kpi_orders: "Commandes"
+  chart_ca: "Chiffre d'affaires par mois"
+  chart_region: "Chiffre d'affaires par région"
+  chart_rfm: "Segmentation RFM des clients"
+  rfm: ["Champions", "Fidèles", "À potentiel", "À risque", "Perdus"]
+  clients: "clients"
+  reco_title: "Mes recommandations"
+  recos:
+    - "Concentrer le budget publicitaire sur {top} : la région pèse {topShare} du chiffre d'affaires sur la période."
+    - "Relancer les {risk} clients « à risque » avec une offre personnalisée avant qu'ils ne passent dans les « perdus »."
+    - "Proposer la livraison offerte dès {threshold} pour faire monter le panier moyen, aujourd'hui à {basket}."
+  table_show: "Voir les données en tableau"
+  table_hide: "Masquer le tableau"
+  col_month: "Mois"
+  method_title: "Méthode"
+  method: "Le même jeu de données est traité en trois outils : nettoyage et premiers tableaux croisés dans Excel, analyse et segmentation RFM en Python (pandas), puis restitution dans un tableau de bord Power BI comme celui-ci."
+  cta_title: "Vous vendez en ligne ?"
+  cta_text: "Je peux analyser vos ventes et vous livrer ce tableau de bord, branché sur vos propres données."
+  cta_button: "Demander un devis"
+ar:
+  meta_title: "تحليل مبيعات التجارة الإلكترونية في المغرب | هشام عقيل"
+  meta_description: "عرض تفاعلي: رقم المعاملات، والهامش، ومتوسط السلة، والأداء حسب الجهات، وتقسيم العملاء وفق نموذج RFM لمتجر إلكتروني مغربي، ببيانات افتراضية."
+  back: "→ العودة إلى الأعمال"
+  title: "تحليل مبيعات التجارة الإلكترونية في المغرب"
+  lead: "سنة من مبيعات متجر إلكتروني مغربي: أين يتحقق رقم المعاملات، وأيّ العملاء ينبغي الحفاظ عليهم، وما الإجراءات التي يجب إطلاقها. اختر الفترة والفئة."
+  fictive: "بيانات افتراضية أُنشئت لغرض العرض"
+  period: "الفترة"
+  periods: [["all", "سنة 2026"], ["0", "الربع الأول"], ["1", "الربع الثاني"], ["2", "الربع الثالث"], ["3", "الربع الرابع"]]
+  category: "الفئة"
+  all_cats: "جميع الفئات"
+  cats: ["الإلكترونيات", "الأزياء", "المنزل", "التجميل"]
+  regions: ["الدار البيضاء - سطات", "الرباط - سلا - القنيطرة", "مراكش - آسفي", "فاس - مكناس", "طنجة - تطوان", "سوس - ماسة"]
+  months: ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو", "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"]
+  currency: "درهم"
+  kpi_ca: "رقم المعاملات"
+  kpi_margin: "نسبة الهامش"
+  kpi_basket: "متوسط السلة"
+  kpi_orders: "الطلبيات"
+  chart_ca: "رقم المعاملات شهرياً"
+  chart_region: "رقم المعاملات حسب الجهة"
+  chart_rfm: "تقسيم العملاء وفق نموذج RFM"
+  rfm: ["الأبطال", "الأوفياء", "الواعدون", "المهدَّدون بالمغادرة", "المفقودون"]
+  clients: "عميل"
+  reco_title: "توصياتي"
+  recos:
+    - "تركيز ميزانية الإعلانات على جهة {top}، إذ تمثّل {topShare} من رقم المعاملات خلال الفترة."
+    - "التواصل من جديد مع {risk} عميلاً من فئة «المهدَّدين بالمغادرة» بعرض مخصّص قبل أن ينتقلوا إلى فئة «المفقودين»."
+    - "اقتراح التوصيل المجاني ابتداءً من {threshold} لرفع متوسط السلة، الذي يبلغ حالياً {basket}."
+  table_show: "عرض البيانات في جدول"
+  table_hide: "إخفاء الجدول"
+  col_month: "الشهر"
+  method_title: "المنهجية"
+  method: "تُعالَج مجموعة البيانات نفسها بثلاث أدوات: التنظيف والجداول المحورية الأولى في Excel، ثم التحليل وتقسيم العملاء وفق نموذج RFM باستخدام Python (pandas)، وأخيراً العرض في لوحة قيادة Power\u00a0BI مثل هذه."
+  cta_title: "هل تبيع عبر الإنترنت؟"
+  cta_text: "يمكنني تحليل مبيعاتك وتسليمك لوحة القيادة هذه، مرتبطةً ببياناتك الخاصة."
+  cta_button: "اطلب عرض سعر"
