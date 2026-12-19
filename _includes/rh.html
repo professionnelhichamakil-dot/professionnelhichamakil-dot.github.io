@@ -1,0 +1,33 @@
+{%- assign t = site.data[page.lang] -%}{%- assign d = site.data.rh[page.lang] -%}
+<section class="page-head">
+  <a class="back" href="{{ t.prefix }}/portfolio/">{{ d.back }}</a>
+  <h1>{{ d.title }}</h1>
+  <p class="lead">{{ d.lead }}</p>
+  <p class="fictive">ⓘ {{ d.fictive }}</p>
+</section>
+<div class="dash" id="demo">
+  <div class="dash-filters">
+    <label>{{ d.department }}<select id="f-dept"><option value="all">{{ d.all_depts }}</option>{% for c in d.depts %}<option value="{{ forloop.index0 }}">{{ c }}</option>{% endfor %}</select></label>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_payroll }}</span><strong id="k-payroll">–</strong></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_headcount }}</span><strong id="k-head">–</strong></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_avg }}</span><strong id="k-avg">–</strong></div>
+    <div class="kpi"><span class="kpi-label">{{ d.kpi_gap }}</span><strong id="k-gap">–</strong></div>
+  </div>
+  <div class="charts">
+    <figure class="card chart"><figcaption>{{ d.chart_seniority }}</figcaption><div class="chart-box" id="c-sen"></div></figure>
+    <figure class="card chart"><figcaption>{{ d.chart_perf }}</figcaption><div class="chart-box" id="c-perf"></div></figure>
+  </div>
+  <div class="charts">
+    <figure class="card chart"><figcaption>{{ d.chart_gap }}</figcaption><div class="chart-box" id="c-gap"></div></figure>
+    <section class="card chart reco"><h2>{{ d.reco_title }}</h2><ol id="recos"></ol></section>
+  </div>
+  <button class="btn ghost" id="t-toggle" type="button" aria-expanded="false">{{ d.table_show }}</button>
+  <div class="card table-wrap" id="t-wrap" hidden><table id="t-data"></table></div>
+</div>
+<section class="card"><h2>{{ d.method_title }}</h2><p>{{ d.method }}</p></section>
+<section class="card hire"><h2>{{ d.cta_title }}</h2><p>{{ d.cta_text }}</p><a class="btn" href="{{ t.prefix }}/contact/?sujet={{ d.title | url_encode }}">{{ d.cta_button }}</a></section>
+<script>window.DEMO_T = {{ d | jsonify }};</script>
+<script src="/assets/js/charts.js" defer></script>
+<script src="/assets/js/rh.js" defer></script>

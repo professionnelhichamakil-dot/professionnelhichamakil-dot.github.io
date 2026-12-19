@@ -128,7 +128,7 @@ cv:
 portfolio:
   meta_title: "Portfolio | Hicham AKIL"
   title: "Portfolio"
-  lead: "Une sélection de réalisations. D'autres tableaux de bord arrivent bientôt."
+  lead: "Des démonstrations interactives et des études de cas, pour voir concrètement comment je travaille."
   open: "Ouvrir l'outil"
   projects:
     - title: "Dashboard vitrine : centre de relation client"
@@ -136,14 +136,21 @@ portfolio:
       text: "Tableau de bord interactif de pilotage : volumes, taux de service, durée de traitement et satisfaction, filtrables par période et par site."
       link: /portfolio/dashboard/
       open: "Voir la démo"
+    - title: "Étude de cas Business Analyst"
+      tag: "Recueil du besoin · Modélisation · Pilotage"
+      text: "Toute la démarche, du premier atelier au tableau de bord livré : cahier des charges, dictionnaire des indicateurs, modèle de données et maquette."
+      link: /portfolio/etude-de-cas/
+      open: "Lire l'étude de cas"
     - title: "Analyse des ventes e-commerce Maroc"
       tag: "Excel · Python · Power BI"
       text: "Le même jeu de données (12 450 transactions) traité en Excel, en Python et en Power BI : chiffre d'affaires, marge, panier moyen, performance régionale, segmentation RFM et recommandations commerciales."
-      soon: "Étude détaillée bientôt en ligne"
+      link: /portfolio/ecommerce/
+      open: "Voir la démo"
     - title: "Étude des salaires pour la direction"
       tag: "SQL · Power BI · RH"
       text: "Masse salariale, équité interne, benchmark marché, écarts par expérience et corrélation entre performance et salaire, avec un dashboard RH pour le pilotage."
-      soon: "Étude détaillée bientôt en ligne"
+      link: /portfolio/rh/
+      open: "Voir la démo"
     - title: "Système de reporting automatisé"
       tag: "Power BI · SQL · SSAS"
       text: "Refonte de la chaîne de reporting d'un grand centre de relation client : collecte automatisée, modèles SSAS optimisés et tableaux de bord Power BI. Résultat : 75 % de temps gagné et 30 à 35 % d'erreurs en moins."

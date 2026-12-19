@@ -1,5 +1,5 @@
 {%- assign t = site.data[page.lang] -%}
-{%- assign s = t[page.section] -%}
+{%- assign s = t[page.section] | default: site.data[page.section][page.lang] -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}" dir="{{ t.dir }}">
 <head>

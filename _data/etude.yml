@@ -1,0 +1,116 @@
+fr:
+  meta_title: "Étude de cas Business Analyst : du besoin au tableau de bord | Hicham AKIL"
+  meta_description: "Étude de cas illustrative : recueil du besoin, cahier des charges, modèle de données, maquette et livraison d'un tableau de bord de pilotage."
+  back: "← Retour au portfolio"
+  title: "Du besoin au tableau de bord : étude de cas"
+  lead: "Comment je mène un projet de Business Analyst, étape par étape, jusqu'au tableau de bord livré. Ce cas est illustratif, inspiré de mes missions, avec des données fictives."
+  fictive: "Cas illustratif, données fictives"
+  context_title: "Le contexte"
+  context: "Un centre de relation client de 450 conseillers, répartis sur 4 sites. Le reporting est fait à la main dans Excel : il prend deux jours par semaine, arrive en retard, et chaque site conteste les chiffres des autres."
+  goals_title: "Les objectifs fixés avec la direction"
+  goals:
+    - "Une seule source de chiffres, partagée par tous les sites."
+    - "Des indicateurs à jour chaque matin, sans travail manuel."
+    - "Une vue adaptée à chaque profil : direction, managers, client."
+  steps_title: "La démarche en 5 étapes"
+  steps:
+    - title: "Recueil du besoin"
+      text: "Ateliers avec la direction, les managers de chaque site et le client. Pour chaque public : quelles décisions prend-il, à quelle fréquence, et avec quels chiffres ?"
+    - title: "Cahier des charges"
+      text: "Les besoins deviennent des user stories et chaque indicateur reçoit une définition unique, validée par tous. C'est l'étape qui met fin aux chiffres contestés."
+    - title: "Modèle de données"
+      text: "Les sources (téléphonie, planning, enquêtes de satisfaction) sont reliées dans un modèle en étoile : une table de faits et des dimensions partagées."
+    - title: "Maquette et validation"
+      text: "Une maquette simple est présentée aux utilisateurs avant tout développement. Deux allers-retours suffisent à valider l'écran final."
+    - title: "Livraison et adoption"
+      text: "Mise en ligne, actualisation automatique chaque matin, courte formation des managers, puis suivi de l'usage pendant le premier mois."
+  stories_title: "Extrait du cahier des charges"
+  stories_cols: ["En tant que…", "je veux…", "afin de…"]
+  stories:
+    - ["Directeur des opérations", "voir le taux de service de chaque site", "réaffecter les équipes là où il le faut"]
+    - ["Manager de site", "suivre la durée de traitement de mon équipe", "cibler les coachings"]
+    - ["Client", "consulter la satisfaction de ses clients", "mesurer la qualité du service rendu"]
+  kpis_title: "Dictionnaire des indicateurs"
+  kpis_cols: ["Indicateur", "Définition", "Fréquence"]
+  kpis:
+    - ["Appels traités", "Appels décrochés par un conseiller, hors appels abandonnés", "Quotidienne"]
+    - ["Taux de service (80/20)", "Part des appels décrochés en moins de 20 secondes, objectif 80 %", "Quotidienne"]
+    - ["Durée moyenne de traitement", "Temps de conversation plus temps de clôture, divisé par les appels traités", "Hebdomadaire"]
+    - ["Satisfaction client", "Part de notes 4 ou 5 sur 5 dans l'enquête après appel", "Mensuelle"]
+  model_title: "Modèle de données en étoile"
+  fact: "Faits : activité quotidienne"
+  fact_fields: "appels, durée, satisfaction"
+  dims: ["Date", "Site", "Équipe", "Conseiller"]
+  results_title: "Résultat"
+  results:
+    - value: "2 jours → 15 min"
+      label: "de reporting par semaine"
+    - value: "1"
+      label: "source de chiffres partagée"
+    - value: "3"
+      label: "vues par profil"
+  results_note: "Résultats illustratifs."
+  final_title: "Le tableau de bord livré"
+  final_text: "Le résultat de cette démarche est le dashboard vitrine : vous pouvez le manipuler vous-même."
+  final_button: "Ouvrir le dashboard vitrine"
+  cta_title: "Un projet de reporting à cadrer ?"
+  cta_text: "Je peux mener cette démarche avec vos équipes, du premier atelier jusqu'au tableau de bord en production."
+  cta_button: "Demander un devis"
+ar:
+  meta_title: "دراسة حالة في تحليل الأعمال: من الحاجة إلى لوحة القيادة | هشام عقيل"
+  meta_description: "دراسة حالة توضيحية: جمع الحاجيات، ودفتر التحملات، ونموذج البيانات، والنموذج الأولي، وتسليم لوحة قيادة."
+  back: "→ العودة إلى الأعمال"
+  title: "من الحاجة إلى لوحة القيادة: دراسة حالة"
+  lead: "كيف أقود مشروعاً في تحليل الأعمال، خطوة بخطوة، حتى تسليم لوحة القيادة. هذه الحالة توضيحية، مستوحاة من مهامّي، ببيانات افتراضية."
+  fictive: "حالة توضيحية ببيانات افتراضية"
+  context_title: "السياق"
+  context: "مركز لخدمة العملاء يضم 450 مستشاراً موزَّعين على 4 مواقع. تُعَدّ التقارير يدوياً في Excel، فتستغرق يومين كل أسبوع، وتصل متأخرة، ويطعن كل موقع في أرقام المواقع الأخرى."
+  goals_title: "الأهداف المحدَّدة مع الإدارة"
+  goals:
+    - "مصدر واحد للأرقام تتقاسمه جميع المواقع."
+    - "مؤشرات محدَّثة كل صباح، دون أي عمل يدوي."
+    - "عرض ملائم لكل فئة: الإدارة، والمديرون، والعميل."
+  steps_title: "المنهجية في 5 مراحل"
+  steps:
+    - title: "جمع الحاجيات"
+      text: "ورشات عمل مع الإدارة ومديري كل موقع والعميل. لكل فئة: ما القرارات التي تتخذها، وبأي وتيرة، وبالاعتماد على أي أرقام؟"
+    - title: "دفتر التحملات"
+      text: "تتحوّل الحاجيات إلى قصص مستخدمين، ويحصل كل مؤشر على تعريف موحَّد يصادق عليه الجميع. وهي المرحلة التي تضع حداً للطعن في الأرقام."
+    - title: "نموذج البيانات"
+      text: "تُربط المصادر (الهاتف، والتخطيط، واستطلاعات الرضا) في نموذج نجمي: جدول وقائع وأبعاد مشتركة."
+    - title: "النموذج الأولي والمصادقة"
+      text: "يُعرض نموذج أولي بسيط على المستخدمين قبل أي تطوير. وتكفي جولتان من الملاحظات للمصادقة على الشاشة النهائية."
+    - title: "التسليم والاعتماد"
+      text: "النشر، والتحديث التلقائي كل صباح، وتكوين قصير للمديرين، ثم تتبّع الاستخدام خلال الشهر الأول."
+  stories_title: "مقتطف من دفتر التحملات"
+  stories_cols: ["بصفتي…", "أريد…", "من أجل…"]
+  stories:
+    - ["مدير العمليات", "رؤية معدل الخدمة في كل موقع", "إعادة توزيع الفرق حيث تدعو الحاجة"]
+    - ["مدير موقع", "تتبّع مدة المعالجة لدى فريقي", "توجيه جلسات المواكبة بدقة"]
+    - ["العميل", "الاطلاع على رضا عملائه", "قياس جودة الخدمة المقدَّمة"]
+  kpis_title: "قاموس المؤشرات"
+  kpis_cols: ["المؤشر", "التعريف", "الوتيرة"]
+  kpis:
+    - ["المكالمات المعالجة", "المكالمات التي أجاب عنها مستشار، باستثناء المكالمات المتخلّى عنها", "يومية"]
+    - ["معدل الخدمة (80/20)", "نسبة المكالمات التي يُجاب عنها في أقل من 20 ثانية، والهدف 80٪", "يومية"]
+    - ["متوسط مدة المعالجة", "مدة المحادثة مضافاً إليها مدة الإغلاق، مقسومةً على عدد المكالمات المعالجة", "أسبوعية"]
+    - ["رضا العملاء", "نسبة التقييمات 4 أو 5 من 5 في الاستطلاع الذي يلي المكالمة", "شهرية"]
+  model_title: "نموذج البيانات النجمي"
+  fact: "الوقائع: النشاط اليومي"
+  fact_fields: "المكالمات، والمدة، والرضا"
+  dims: ["التاريخ", "الموقع", "الفريق", "المستشار"]
+  results_title: "النتيجة"
+  results:
+    - value: "من يومين إلى 15 دقيقة"
+      label: "لإعداد التقارير أسبوعياً"
+    - value: "1"
+      label: "مصدر أرقام مشترك"
+    - value: "3"
+      label: "عروض حسب الفئة"
+  results_note: "نتائج توضيحية."
+  final_title: "لوحة القيادة المسلَّمة"
+  final_text: "ثمرة هذه المنهجية هي لوحة القيادة النموذجية، ويمكنك تجربتها بنفسك."
+  final_button: "فتح لوحة القيادة النموذجية"
+  cta_title: "هل لديك مشروع تقارير يحتاج إلى تأطير؟"
+  cta_text: "يمكنني قيادة هذه المنهجية مع فرقك، من الورشة الأولى إلى لوحة القيادة قيد التشغيل."
+  cta_button: "اطلب عرض سعر"

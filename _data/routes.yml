@@ -5,3 +5,6 @@ services: /services/
 shop: /boutique/
 contact: /contact/
 dashboard: /portfolio/dashboard/
+ecommerce: /portfolio/ecommerce/
+rh: /portfolio/rh/
+etude: /portfolio/etude-de-cas/

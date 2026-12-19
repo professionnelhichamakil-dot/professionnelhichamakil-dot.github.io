@@ -141,3 +141,25 @@ h3{font-size:1.05rem}
 .table-wrap th,.table-wrap td{padding:.5rem .7rem;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
 .table-wrap th{color:var(--muted);font-weight:600}
 .soon-note{color:var(--muted);font-size:.9rem;font-weight:600}
+.bar.hl{fill:#5ba3f2}
+.reco ol{margin:0;padding-inline-start:1.2rem;display:grid;gap:.8rem;color:#c9d1e4}
+.reco h2{font-size:1.05rem}
+.charts + .charts{margin-top:1.2rem}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.checks li{padding-inline-start:1.6rem;position:relative}
+.checks li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:800}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem}
+.steps li{display:flex;gap:1rem;align-items:flex-start}
+.steps h3{margin:.1rem 0 .3rem}
+.steps p{margin:0;color:#c9d1e4}
+.step-n{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f3d27a,#c8962f);color:#1a1405;font-weight:800}
+.table-wrap table.wrap td{white-space:normal}
+.card .table-wrap td{white-space:normal}
+.star{display:grid;grid-template-columns:1fr 1.4fr 1fr;grid-template-rows:auto auto;gap:1rem 2rem;align-items:center;max-width:720px;margin:1rem auto 0;position:relative}
+.star .fact{grid-column:2;grid-row:1/3;padding:1.4rem;border:2px solid var(--accent);border-radius:16px;text-align:center;background:rgba(224,180,86,.08);display:flex;flex-direction:column;gap:.3rem}
+.star .fact span{color:var(--muted);font-size:.9rem}
+.star .dim{padding:.8rem 1rem;border:1px solid var(--series-1,#338ced);border-radius:12px;text-align:center;background:rgba(51,140,237,.1);font-weight:600}
+.star .d1{grid-column:1;grid-row:1}.star .d2{grid-column:1;grid-row:2}.star .d3{grid-column:3;grid-row:1}.star .d4{grid-column:3;grid-row:2}
+@media (max-width:600px){.star{grid-template-columns:1fr 1fr}.star .fact{grid-column:1/3;grid-row:2}.star .d1{grid-row:1;grid-column:1}.star .d2{grid-row:1;grid-column:2}.star .d3{grid-row:3;grid-column:1}.star .d4{grid-row:3;grid-column:2}}
+.stats.left{justify-content:flex-start;margin-top:.5rem}
+.small{font-size:.85rem}
