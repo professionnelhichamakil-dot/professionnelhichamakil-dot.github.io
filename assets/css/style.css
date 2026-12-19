@@ -140,3 +140,4 @@ h3{font-size:1.05rem}
 .table-wrap table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .table-wrap th,.table-wrap td{padding:.5rem .7rem;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
 .table-wrap th{color:var(--muted);font-weight:600}
+.soon-note{color:var(--muted);font-size:.9rem;font-weight:600}
