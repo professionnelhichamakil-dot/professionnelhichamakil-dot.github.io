@@ -2,5 +2,5 @@
 <section class="page-head"><h1>{{ p.title }}</h1><p class="lead">{{ p.lead }}</p></section>
 <div class="cards">{% for pr in p.projects %}
   <article class="card project"><span class="tag">{{ pr.tag }}</span><h2>{{ pr.title }}</h2><p>{{ pr.text }}</p>
-  {% if pr.link %}<a class="btn ghost" href="{{ pr.link }}">{{ p.open }} →</a>{% endif %}</article>{% endfor %}
+  {% if pr.link %}<a class="btn ghost" href="{{ pr.link }}">{{ pr.open | default: p.open }} {% if t.dir == 'rtl' %}←{% else %}→{% endif %}</a>{% endif %}</article>{% endfor %}
 </div>
