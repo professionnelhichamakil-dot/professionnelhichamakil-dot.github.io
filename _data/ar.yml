@@ -62,7 +62,9 @@ cv:
   skills_title: "المهارات"
   skills:
     - name: "ذكاء الأعمال وتصوير البيانات"
-      items: ["Power BI (DAX, M)", "Domo", "لوحات القيادة ومؤشرات الأداء", "Power Query / Power Pivot"]
+      items: ["Power BI (DAX, M)", "Looker", "Domo", "لوحات القيادة ومؤشرات الأداء", "Power Query / Power Pivot"]
+    - name: "الحوسبة السحابية والتطوير"
+      items: ["Google Cloud (Cloud Run)", "BigQuery", "Google Apps Script", "Python FastAPI", "Terraform"]
     - name: "الذكاء الاصطناعي"
       items: ["AI Agents", "Agentic AI", "Prompt Engineering"]
     - name: "قواعد البيانات و ETL"
@@ -73,6 +75,13 @@ cv:
       items: ["العربية (اللغة الأم)", "الفرنسية (بطلاقة)", "الإنجليزية (مستوى مهني)"]
   experience_title: "الخبرات المهنية"
   experience:
+    - role: "Business Analyst"
+      company: "Intelcia، الرباط"
+      period: "منذ أكتوبر 2026"
+      points:
+        - "تصميم لوحات قيادة مخصّصة لعدة فئات من المستخدمين (الإدارة، والمديرون، والعميل) باستخدام Looker و BigQuery."
+        - "ترحيل تطبيقات التقارير من Google Apps Script إلى Google Cloud (Cloud Run و Python FastAPI و Terraform)."
+        - "أتمتة تدفقات البيانات بين Looker و BigQuery و Google Workspace وضمان موثوقيتها."
     - role: "Sr. Technical Representative, MIS & Data Analytics"
       company: "Concentrix، الرباط"
       period: "أبريل 2024 – ماي 2026"

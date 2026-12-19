@@ -62,7 +62,9 @@ cv:
   skills_title: "Compétences"
   skills:
     - name: "Data Viz & BI"
-      items: ["Power BI (DAX, M)", "Domo", "Tableaux de bord & KPIs", "Power Query / Power Pivot"]
+      items: ["Power BI (DAX, M)", "Looker", "Domo", "Tableaux de bord & KPIs", "Power Query / Power Pivot"]
+    - name: "Cloud & développement"
+      items: ["Google Cloud (Cloud Run)", "BigQuery", "Google Apps Script", "Python FastAPI", "Terraform"]
     - name: "Intelligence artificielle"
       items: ["AI Agents", "Agentic AI", "Prompt Engineering"]
     - name: "Bases de données & ETL"
@@ -73,6 +75,13 @@ cv:
       items: ["Arabe (maternel)", "Français (courant)", "Anglais (professionnel)"]
   experience_title: "Expériences"
   experience:
+    - role: "Business Analyst"
+      company: "Intelcia, Rabat"
+      period: "Depuis oct. 2026"
+      points:
+        - "Conception de tableaux de bord de pilotage multi-profils (direction, managers, client) avec Looker et BigQuery."
+        - "Migration d'applications de reporting Google Apps Script vers Google Cloud (Cloud Run, Python FastAPI, Terraform)."
+        - "Automatisation et fiabilisation des flux de données entre Looker, BigQuery et Google Workspace."
     - role: "Sr. Technical Representative, MIS & Data Analytics"
       company: "Concentrix, Rabat"
       period: "Avr. 2024 – Mai 2026"
