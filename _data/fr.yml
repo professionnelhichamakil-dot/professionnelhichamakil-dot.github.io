@@ -156,7 +156,7 @@ portfolio:
       text: "Refonte de la chaîne de reporting d'un grand centre de relation client : collecte automatisée, modèles SSAS optimisés et tableaux de bord Power BI. Résultat : 75 % de temps gagné et 30 à 35 % d'erreurs en moins."
     - title: "Générateur de cartes Bonne année 2027"
       tag: "Application web · JavaScript · Canvas"
-      text: "On écrit un nom, on choisit un look, et la carte se dessine en direct : 6 styles, photo ou logo, formats post et story, export en image HD et en vidéo animée. Tout se passe dans le navigateur, sans serveur."
+      text: "On écrit un nom, on choisit un look, et la carte se dessine en direct : 6 styles, photo ou logo, formats post et story, export en image HD et en vidéo animée. Disponible en français, arabe et anglais, sans serveur."
       link: /cartes-2027/
       open: "Créer une carte"
     - title: "Kanban de pilotage (WFM)"
