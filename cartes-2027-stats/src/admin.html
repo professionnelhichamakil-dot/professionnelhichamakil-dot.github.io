@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cartes 2027 : statistiques</title>
+<style>
+:root{color-scheme:dark;--nuit:#0A1931;--nuit-2:#11254a;--filet:#24395f;--trait:#5d76a3;--or:#D4AF37;--or-clair:#f3dc8e;--texte:#f4f1e6;--doux:#b9c5dc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nuit);color:var(--texte);font:16px/1.5 system-ui,sans-serif}
+.page{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:0 0 14px;color:var(--or-clair)}
+h2{font-size:18px;margin:0 0 12px}
+section{margin-top:34px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--or-clair);outline-offset:2px}
+.filtres{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filtres label{font-size:14px;color:var(--doux)}
+input,button,.btn{min-height:44px;font:inherit;border-radius:10px;padding:8px 14px}
+input{display:block;background:var(--nuit-2);color:var(--texte);border:1px solid var(--trait)}
+button,.btn{display:inline-flex;align-items:center;background:none;color:var(--or-clair);border:1px solid var(--or);cursor:pointer;text-decoration:none}
+button:disabled{opacity:.55;cursor:wait}
+button.actif{background:var(--or);color:var(--nuit)}
+#etat{min-height:24px;margin:12px 0 0;color:var(--doux)}
+#etat.erreur{color:#ffb4a8}
+.chiffres{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--filet);border:1px solid var(--filet);border-radius:12px;overflow:hidden;margin:0}
+.chiffres div{background:var(--nuit);padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.chiffres dt{color:var(--doux);font-size:14px;line-height:1.3}
+.chiffres dd{margin:4px 0 0;font-size:27px;font-weight:600;line-height:1.2}
+@media (min-width:760px){.chiffres{grid-template-columns:repeat(5,1fr)}}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:34px}
+.graphe{position:relative}
+svg{display:block;width:100%;height:210px;overflow:visible}
+svg text{fill:var(--doux);font-size:12px}
+.barre{fill:var(--or)}
+g:hover>.barre,g:focus>.barre{fill:var(--or-clair)}
+g:focus{outline:none}
+.bulle{position:absolute;top:0;pointer-events:none;background:#f4f1e6;color:#0A1931;padding:4px 10px;border-radius:8px;font-size:14px;white-space:nowrap;transform:translateX(-50%)}
+.defile{overflow:auto;max-height:480px}
+.defile th{position:sticky;top:0;background:var(--nuit)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--filet);white-space:nowrap}
+th{color:var(--doux);font-weight:500}
+td.n{text-align:end}
+.rang td:nth-child(2){width:55%}
+.jauge{height:10px;border-radius:0 4px 4px 0;background:var(--or);min-width:2px}
+details{margin-top:10px}summary{cursor:pointer;color:var(--doux);min-height:32px}
+.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:20px}
+.carte img,.carte .vide{width:100%;aspect-ratio:1;object-fit:contain;background:var(--nuit-2);border-radius:8px;display:grid;place-items:center;color:var(--doux);font-size:14px}
+.carte dl{margin:8px 0;font-size:14px;display:grid;grid-template-columns:auto 1fr;gap:2px 10px}
+.carte dt{color:var(--doux)}.carte dd{margin:0}
+.connexion{max-width:360px;display:grid;gap:14px}.connexion input{width:100%;margin-top:4px}
+.haut{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.erreur{color:#ffb4a8}
+.vide-texte{color:var(--doux)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="haut"><h1>Cartes 2027 : statistiques</h1><button type="button" id="sortir" hidden>Déconnexion</button></div>
+  <form class="connexion" id="connexion" hidden>
+    <label>Mot de passe <input type="password" id="mdp" autocomplete="current-password" required></label>
+    <button>Se connecter</button>
+    <p class="erreur" id="erreurConnexion" role="alert"></p>
+  </form>
+  <div id="prive" hidden>
+  <form class="filtres" id="filtres">
+    <button type="button" data-jours="0">Aujourd'hui</button>
+    <button type="button" data-jours="6">7 jours</button>
+    <button type="button" data-jours="">Tout</button>
+    <label>Du <input type="date" id="debut"></label>
+    <label>Au <input type="date" id="fin"></label>
+    <button>Filtrer</button>
+    <button type="button" id="csv">Exporter en CSV</button>
+  </form>
+  <p id="etat" role="status"></p>
+
+  <div id="resultats" hidden>
+    <dl class="chiffres" id="chiffres"></dl>
+    <div class="duo">
+      <section><h2>Visites par jour</h2><div class="graphe" id="parJour"></div></section>
+      <section><h2>Visites par heure, heure du Maroc</h2><div class="graphe" id="parHeure"></div></section>
+    </div>
+    <div class="duo">
+      <section><h2>Looks les plus téléchargés</h2><div id="looks"></div></section>
+      <section><h2>Sources des visites</h2><div id="sources"></div></section>
+    </div>
+    <section><h2>100 derniers événements</h2><div class="defile" id="derniers"></div></section>
+  </div>
+  <section><h2>Cartes conservées avec accord</h2><p class="vide-texte" id="etatCartes">Chargement…</p><div class="galerie" id="galerie"></div></section>
+  <section><h2>Remise à zéro</h2><p class="vide-texte">Efface toutes les statistiques, par exemple après tes essais. Les cartes conservées ne sont pas touchées.</p><button type="button" id="vider">Effacer les statistiques</button></section>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+async function api(route, options){
+  const r = await fetch("/admin/" + route, options);
+  if (r.status === 401 && route !== "connexion") { montrerConnexion(); throw new Error("reconnecte-toi"); }
+  const d = await r.json(); if (!r.ok) throw new Error(d.erreur); return d;
+}
+const periode = () => new URLSearchParams({ debut: $('debut').value, fin: $('fin').value });
+const el = (nom, props = {}, ...enfants) => { const e = Object.assign(document.createElement(nom), props); e.append(...enfants); return e; };
+const nb = n => n.toLocaleString('fr-FR'), pct = t => t === null ? 'Aucune donnée' : (t * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 }) + ' %';
+const LANGUES = { fr: 'Français', ar: 'Arabe', en: 'Anglais' };
+const LOOKS = { bleu: 'Bleu nuit et or', noir: 'Noir et or', blanc: 'Blanc et or', rouge: 'Rouge fête', vert: 'Vert émeraude', violet: 'Violet futuriste' };
+const SOURCES = { instagram: 'Instagram', facebook: 'Facebook', whatsapp: 'WhatsApp', tiktok: 'TikTok', google: 'Google', share: 'Lien partagé', site: 'Ton site', direct: 'Direct', autre: 'Autre' };
+const ACTIONS = { page_view: 'Visite', language_change: 'Changement de langue', choose_look: 'Choix du look', generate_preview: 'Aperçu personnalisé', download_image: 'Téléchargement image',
+  export_video: 'Export vidéo', share_click: 'Clic Partager', share_fallback_whatsapp: 'Partage WhatsApp (plan B)', copy_link: 'Lien copié', click_commerce_whatsapp: 'Clic commerce WhatsApp' };
+const jourFr = j => j.split('-').reverse().slice(0, 2).join('/');
+
+function colonnes(cible, donnees, pasLibelle){ // une seule série : pas de légende
+  const L = 480, H = 210, g = 34, bas = 24, haut = 26, max = Math.max(1, ...donnees.map(d => d[1]));
+  const base10 = Math.pow(10, Math.floor(Math.log10(max))), pas = [.5, 1, 2, 5, 10].map(m => m * base10).find(p => p >= 1 && max / p <= 4) || 1, sommet = Math.ceil(max / pas) * pas;
+  const y = v => H - bas - v / sommet * (H - bas - haut), bande = (L - g) / donnees.length, l = Math.min(24, Math.max(1, bande - 2)), NS = 'http://www.w3.org/2000/svg';
+  const s = (n, a, t) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; };
+  const svg = s('svg', { viewBox: `0 0 ${L} ${H}`, role: 'img', 'aria-label': 'Graphique en colonnes, valeurs dans le tableau ci-dessous' }), bulle = el('div', { className: 'bulle', hidden: true });
+  for (let v = 0; v <= sommet; v += pas) svg.append(s('line', { x1: g, x2: L, y1: y(v), y2: y(v), stroke: '#24395f' }), s('text', { x: g - 8, y: y(v) + 4, 'text-anchor': 'end' }, nb(v)));
+  const max1 = donnees.findIndex(d => d[1] === max);
+  donnees.forEach(([nom, v], i) => {
+    const cx = g + bande * (i + .5), x = cx - l / 2, h = y(0) - y(v), r = Math.min(4, h, l / 2), G = s('g', {});
+    G.append(s('rect', { x: g + bande * i, y: 0, width: bande, height: H - bas, fill: 'transparent' }));
+    if (v) G.append(s('path', { class: 'barre', d: `M${x},${y(0)}v${-(h - r)}q0,${-r} ${r},${-r}h${l - 2 * r}q${r},0 ${r},${r}v${h - r}z` }));
+    if (v && i === max1) G.append(s('text', { x: cx, y: y(v) - 6, 'text-anchor': 'middle', style: 'fill:#f4f1e6;font-weight:600' }, nb(v)));
+    if (i % pasLibelle === 0) G.append(s('text', { x: cx, y: H - 6, 'text-anchor': 'middle' }, nom));
+    G.onpointerenter = () => { bulle.textContent = `${nom} : ${nb(v)} visite${v > 1 ? 's' : ''}`; bulle.style.left = Math.min(86, Math.max(14, cx / L * 100)) + '%'; bulle.hidden = false; };
+    G.onpointerleave = () => { bulle.hidden = true; };
+    svg.append(G);
+  });
+  cible.replaceChildren(svg, bulle, el('details', {}, el('summary', { textContent: 'Voir le tableau' }), tableau(['Période', 'Visites'], donnees.map(d => [d[0], nb(d[1])]))));
+}
+function tableau(entetes, lignes){
+  return el('table', {}, el('thead', {}, el('tr', {}, ...entetes.map(t => el('th', { textContent: t, scope: 'col' })))), el('tbody', {}, ...lignes.map(l => el('tr', {}, ...l.map(c => el('td', { textContent: c }))))));
+}
+function classement(cible, donnees, noms){
+  const l = Object.entries(donnees).sort((a, b) => b[1] - a[1]), max = l.length ? l[0][1] : 1;
+  if (!l.length) return cible.replaceChildren(el('p', { className: 'vide-texte', textContent: 'Rien sur cette période.' }));
+  cible.replaceChildren(el('table', { className: 'rang' }, el('tbody', {}, ...l.map(([c, v]) => {
+    const j = el('div', { className: 'jauge' }); j.style.width = v / max * 100 + '%';
+    return el('tr', {}, el('td', { textContent: noms[c] || c }), el('td', {}, j), el('td', { className: 'n', textContent: nb(v) }));
+  }))));
+}
+function serieJours(jours){ // les jours sans visite comptent aussi
+  const cles = Object.keys(jours).sort(); if (!cles.length) return [];
+  const out = [], fin = new Date(cles[cles.length - 1] + 'T00:00:00Z');
+  for (let d = new Date(cles[0] + 'T00:00:00Z'); d <= fin; d.setUTCDate(d.getUTCDate() + 1)) { const c = d.toISOString().slice(0, 10); out.push([jourFr(c), jours[c] || 0]); }
+  return out;
+}
+let demande = 0;
+async function charger(){
+  const n = ++demande; $('etat').className = ''; $('etat').textContent = 'Chargement…';
+  try {
+    const d = await api('donnees?' + periode()); if (n !== demande) return;
+    const langue = Object.entries(d.langues).sort((a, b) => b[1] - a[1])[0], c = d.compte;
+    $('chiffres').replaceChildren(...[['Visites', nb(c.page_view)], ['Visiteurs uniques', nb(d.visiteurs)], ['Téléchargements image', nb(c.download_image)], ['Exports vidéo', nb(c.export_video)],
+      ['Clics sur Partager', nb(c.share_click)], ['Clics commerce', nb(c.click_commerce_whatsapp)], ['Langue la plus choisie', langue ? LANGUES[langue[0]] : 'Aucune'],
+      ['Visite vers téléchargement', pct(d.taux.telechargement)], ['Téléchargement vers partage', pct(d.taux.partage)], ['Visite vers clic commerce', pct(d.taux.commerce)]]
+      .map(([t, v]) => el('div', {}, el('dt', { textContent: t }), el('dd', { textContent: v }))));
+    $('resultats').hidden = false;
+    const j = serieJours(d.jours);
+    if (j.length) colonnes($('parJour'), j, Math.ceil(j.length / 8)); else $('parJour').replaceChildren(el('p', { className: 'vide-texte', textContent: 'Aucune visite sur cette période.' }));
+    colonnes($('parHeure'), d.heures.map((v, h) => [h + ' h', v]), 4);
+    classement($('looks'), d.looks, LOOKS); classement($('sources'), d.sources, SOURCES);
+    $('derniers').replaceChildren(tableau(['Date', 'Heure', 'Action', 'Langue', 'Look', 'Source', 'Appareil', 'Identifiant'],
+      d.derniers.map(l => [l[0].split('-').reverse().join('/'), l[1], ACTIONS[l[2]] || l[2], LANGUES[l[3]], LOOKS[l[4]], SOURCES[l[5]], l[6], l[7]])));
+    $('etat').textContent = `${nb(d.total)} événement${d.total > 1 ? 's' : ''} sur la période.`;
+  } catch (e) { if (n !== demande) return; $('etat').className = 'erreur'; $('etat').textContent = 'Le chargement a échoué : ' + e.message; }
+}
+$('filtres').onsubmit = e => { e.preventDefault(); marquer(null); charger(); };
+const marquer = b => document.querySelectorAll('[data-jours]').forEach(x => x.classList.toggle('actif', x === b));
+const auMaroc = d => d.toLocaleDateString('en-CA', { timeZone: 'Africa/Casablanca' });
+document.querySelectorAll('[data-jours]').forEach(b => b.onclick = () => {
+  marquer(b); const n = b.dataset.jours;
+  $('fin').value = n === '' ? '' : auMaroc(new Date()); $('debut').value = n === '' ? '' : auMaroc(new Date(Date.now() - n * 864e5)); charger();
+});
+$('csv').onclick = async () => {
+  $('csv').disabled = true;
+  try {
+    const lignes = []; let page, apres = 0;
+    do { page = await api(`export?${periode()}&apres=${apres}`); lignes.push(...page); if (page.length) apres = page[page.length - 1].id; } while (page.length === 5000);
+    const cols = ['jour', 'heure', 'action', 'session', 'visiteur', 'langue', 'look', 'format', 'sortie', 'source', 'appareil', 'navigateur'];
+    const t = [cols.join(';'), ...lignes.map(l => cols.map(c => `"${l[c]}"`).join(';'))].join('\r\n');
+    const a = el('a', { href: URL.createObjectURL(new Blob(['\ufeff' + t], { type: 'text/csv' })), download: 'cartes-2027-statistiques.csv' });
+    document.body.append(a); a.click(); a.remove();
+  } catch (e) { $('etat').className = 'erreur'; $('etat').textContent = "L'export a échoué : " + e.message; }
+  $('csv').disabled = false;
+};
+
+async function galerie(){
+  try {
+    const cartes = await api('cartes'); $('galerie').replaceChildren();
+    const compter = () => { const n = $('galerie').children.length; $('etatCartes').textContent = n ? `${nb(n)} carte${n > 1 ? 's' : ''}. Suppression automatique à la date d'expiration.` : 'Aucune carte conservée.'; };
+    for (const c of cartes) {
+      const vide = el('img', { loading: 'lazy', src: '/admin/image?ref=' + c.reference, alt: 'Carte ' + c.reference });
+      const b = el('button', { type: 'button', textContent: 'Supprimer' }), dl = el('dl');
+      for (const [t, v] of [['Référence', c.reference], ['Date', c.jour + ' ' + c.heure], ['Langue', LANGUES[c.langue]], ['Look', LOOKS[c.look]], ['Expire le', c.expiration], ['Publication autorisée', c.publication ? 'oui' : 'non']]) dl.append(el('dt', { textContent: t }), el('dd', { textContent: v }));
+      const carte = el('article', { className: 'carte' }, vide, dl, b); $('galerie').append(carte);
+      deuxClics(b, async () => { await api('supprimer?ref=' + c.reference, { method: 'POST' }); carte.remove(); compter(); });
+    }
+    compter();
+  } catch (e) { $('etatCartes').textContent = 'Le chargement des cartes a échoué : ' + e.message; }
+}
+function deuxClics(b, action){ // deux clics : pas d'effacement par erreur
+  const texte = b.textContent; let sur = false, minuteur;
+  b.onclick = async () => {
+    if (!sur) { sur = true; b.textContent = 'Confirmer'; minuteur = setTimeout(() => { sur = false; b.textContent = texte; }, 4000); return; }
+    clearTimeout(minuteur); sur = false; b.disabled = true; b.textContent = 'Suppression…';
+    try { await action(); b.textContent = texte; } catch { b.textContent = 'Échec, réessayer'; }
+    b.disabled = false;
+  };
+}
+deuxClics($('vider'), async () => { await api('vider', { method: 'POST' }); charger(); });
+
+const ERREURS = { motdepasse: 'Mot de passe incorrect.', attente: 'Trop d\'essais. Réessaie dans 15 minutes.',
+  configuration: 'Le mot de passe configuré chez Cloudflare est absent ou fait moins de 14 caractères.' };
+function montrerConnexion(){ $('prive').hidden = $('sortir').hidden = true; $('connexion').hidden = false; $('mdp').focus(); }
+function ouvrir(){ $('connexion').hidden = true; $('prive').hidden = $('sortir').hidden = false; document.querySelector('[data-jours="6"]').click(); galerie(); }
+$('connexion').onsubmit = async e => {
+  e.preventDefault(); $('erreurConnexion').textContent = '';
+  try { await api('connexion', { method: 'POST', body: JSON.stringify({ mdp: $('mdp').value }) }); $('mdp').value = ''; ouvrir(); }
+  catch (x) { $('erreurConnexion').textContent = ERREURS[x.message] || 'Connexion impossible. Réessaie.'; }
+};
+$('sortir').onclick = async () => { await api('deconnexion', { method: 'POST' }); montrerConnexion(); };
+api('cartes').then(ouvrir, () => montrerConnexion());
+</script>
+</body>
+</html>

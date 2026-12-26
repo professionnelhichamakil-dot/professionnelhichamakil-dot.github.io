@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "cartes-2027-stats",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "d1_databases": [{ "binding": "DB", "database_name": "cartes-2027-stats" }],
+  // purge automatique chaque nuit
+  "triggers": { "crons": ["0 3 * * *"] }
+}

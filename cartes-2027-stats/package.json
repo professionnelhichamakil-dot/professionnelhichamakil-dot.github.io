@@ -1,0 +1,13 @@
+{
+  "name": "cartes-2027-stats",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.60.0" },
+  "cloudflare": {
+    "bindings": {
+      "DB": { "description": "Base de données privée. Garde le nom proposé." },
+      "MOT_DE_PASSE_ADMIN": { "description": "Invente un mot de passe d'au moins 14 caractères pour ton dashboard. Ne l'envoie à personne." }
+    }
+  }
+}

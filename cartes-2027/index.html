@@ -25,8 +25,9 @@
 // sans + ni espaces.
 const WHATSAPP_COMMERCE = "212695551727";
 
-// Adresse de ton Apps Script (statistiques et cartes conservées), elle finit
-// par /exec. Vide : aucune statistique et pas de cases de consentement.
+// Adresse de ton Worker Cloudflare (statistiques et cartes conservées), par
+// exemple https://cartes-2027-stats.ton-nom.workers.dev, sans / à la fin.
+// Vide : aucune statistique et pas de cases de consentement.
 const URL_STATS = "";
 
 // La signature en bas à gauche des cartes.
@@ -324,17 +325,17 @@ const TEXTES = {
     accordRef: "Carte conservée 30 jours. Garde cette référence si tu veux la faire supprimer :",
     confTitre: "Confidentialité",
     confCompteT: "Ce qui est compté",
-    confCompte: "Les visites et les clics : langue, look, format, provenance (par exemple Instagram), type d'appareil, langue du navigateur, date et heure. Un identifiant tiré au hasard, enregistré dans ton navigateur, évite de compter deux fois la même personne. Il ne dit pas qui tu es.",
+    confCompte: "Les visites et les clics : langue, look, format, provenance (par exemple Instagram), type d'appareil, langue du navigateur, date et heure. Une empreinte codée de ton adresse IP et de ton navigateur évite de compter deux fois la même personne. Elle n'est pas utilisée pour savoir qui tu es.",
     confJamaisT: "Ce qui n'est pas enregistré",
-    confJamais: "Les statistiques ne contiennent jamais ton prénom, ton message, ta photo, ton numéro de téléphone ni ton adresse IP. Les données passent par les services de Google, qui voient l'adresse IP de la connexion, mais je ne l'enregistre pas.",
+    confJamais: "Les statistiques ne contiennent jamais ton prénom, ton message, ta photo, ton numéro de téléphone ni ton adresse IP. Les données sont stockées chez Cloudflare, qui voit l'adresse IP de la connexion, mais je n'enregistre que l'empreinte codée.",
     confPourquoiT: "Pourquoi",
     confPourquoi: "Pour savoir si la page est utile, quels looks plaisent et comment l'améliorer.",
     confCarteT: "Ta carte finale",
     confCarte: "Elle est envoyée seulement si tu coches la première case, avec le prénom, le message et l'image qui sont dessus. Elle est montrée comme exemple seulement si tu coches aussi la deuxième case. Sans case cochée, tout reste sur ton appareil.",
     confDureeT: "Combien de temps",
-    confDuree: "Les cartes sont supprimées automatiquement après 30 jours. Les statistiques sont supprimées après 12 mois.",
+    confDuree: "Les cartes sont supprimées automatiquement après 30 jours. Les statistiques sont supprimées après 12 mois. Une copie de secours technique peut rester 7 jours de plus.",
     confSuppT: "Demander la suppression",
-    confSupp: "Écris-moi sur WhatsApp avec la référence de ta carte. Sans référence, donne la date, l'heure et le look. Pour effacer l'identifiant, efface les données de ce site dans ton navigateur.",
+    confSupp: "Écris-moi sur WhatsApp avec la référence de ta carte. Sans référence, donne la date, l'heure et le look.",
     confBouton: "Demander la suppression sur WhatsApp",
     confMessage: "Bonjour, je veux supprimer ma carte 2027. Référence : ",
   },
@@ -377,17 +378,17 @@ const TEXTES = {
     accordRef: "تم حفظ البطاقة لمدة 30 يوماً. احتفظ بهذا المرجع إذا أردت حذفها:",
     confTitre: "الخصوصية",
     confCompteT: "ما الذي نحسبه",
-    confCompte: "الزيارات والنقرات: اللغة، والتصميم، والمقاس، ومصدر الزيارة (مثل إنستغرام)، ونوع الجهاز، ولغة المتصفح، والتاريخ والساعة. يُحفظ في متصفحك رقم عشوائي حتى لا يُحسب الشخص نفسه مرتين، وهو لا يكشف هويتك.",
+    confCompte: "الزيارات والنقرات: اللغة، والتصميم، والمقاس، ومصدر الزيارة (مثل إنستغرام)، ونوع الجهاز، ولغة المتصفح، والتاريخ والساعة. نستعمل بصمة مشفرة لعنوان IP والمتصفح حتى لا يُحسب الشخص نفسه مرتين، ولا نستعملها لمعرفة هويتك.",
     confJamaisT: "ما الذي لا نسجله",
-    confJamais: "لا تحتوي الإحصائيات أبداً على اسمك أو رسالتك أو صورتك أو رقم هاتفك أو عنوان IP الخاص بك. تمر البيانات عبر خدمات Google التي ترى عنوان IP عند الاتصال، لكنني لا أسجله.",
+    confJamais: "لا تحتوي الإحصائيات أبداً على اسمك أو رسالتك أو صورتك أو رقم هاتفك أو عنوان IP الخاص بك. تُحفظ البيانات لدى Cloudflare التي ترى عنوان IP عند الاتصال، لكنني لا أسجل إلا البصمة المشفرة.",
     confPourquoiT: "لماذا",
     confPourquoi: "لمعرفة هل الصفحة مفيدة، وما هي التصاميم المفضلة، وكيف يمكن تحسينها.",
     confCarteT: "بطاقتك النهائية",
     confCarte: "تُرسل فقط إذا وضعت علامة في الخانة الأولى، مع الاسم والرسالة والصورة الموجودة عليها. ولا تُعرض كمثال إلا إذا وضعت علامة في الخانة الثانية أيضاً. بدون ذلك، يبقى كل شيء في جهازك.",
     confDureeT: "مدة الحفظ",
-    confDuree: "تُحذف البطاقات تلقائياً بعد 30 يوماً، وتُحذف الإحصائيات بعد 12 شهراً.",
+    confDuree: "تُحذف البطاقات تلقائياً بعد 30 يوماً، وتُحذف الإحصائيات بعد 12 شهراً. وقد تبقى نسخة احتياطية تقنية لمدة 7 أيام إضافية.",
     confSuppT: "طلب الحذف",
-    confSupp: "راسلني على واتساب مع مرجع بطاقتك. إذا لم يكن لديك المرجع، اذكر التاريخ والساعة والتصميم. ولحذف الرقم العشوائي، امسح بيانات هذا الموقع من متصفحك.",
+    confSupp: "راسلني على واتساب مع مرجع بطاقتك. إذا لم يكن لديك المرجع، اذكر التاريخ والساعة والتصميم.",
     confBouton: "طلب الحذف على واتساب",
     confMessage: "السلام، أريد حذف بطاقتي 2027. المرجع: ",
   },
@@ -430,17 +431,17 @@ const TEXTES = {
     accordRef: "Card kept for 30 days. Save this reference if you want it deleted:",
     confTitre: "Privacy",
     confCompteT: "What is counted",
-    confCompte: "Visits and clicks: language, style, format, where you came from (for example Instagram), type of device, browser language, date and time. A random identifier saved in your browser avoids counting the same person twice. It does not say who you are.",
+    confCompte: "Visits and clicks: language, style, format, where you came from (for example Instagram), type of device, browser language, date and time. A coded fingerprint of your IP address and browser avoids counting the same person twice. It is not used to find out who you are.",
     confJamaisT: "What is not recorded",
-    confJamais: "The statistics never contain your name, your message, your photo, your phone number or your IP address. Data goes through Google services, which see the IP address of the connection, but I do not record it.",
+    confJamais: "The statistics never contain your name, your message, your photo, your phone number or your IP address. Data is stored with Cloudflare, which sees the IP address of the connection, but I only record the coded fingerprint.",
     confPourquoiT: "Why",
     confPourquoi: "To know whether the page is useful, which styles people like and how to improve it.",
     confCarteT: "Your final card",
     confCarte: "It is sent only if you tick the first box, with the name, message and image shown on it. It is shown as an example only if you also tick the second box. If no box is ticked, everything stays on your device.",
     confDureeT: "How long",
-    confDuree: "Cards are deleted automatically after 30 days. Statistics are deleted after 12 months.",
+    confDuree: "Cards are deleted automatically after 30 days. Statistics are deleted after 12 months. A technical backup may remain for 7 more days.",
     confSuppT: "Ask for deletion",
-    confSupp: "Message me on WhatsApp with your card's reference. If you don't have it, give the date, time and style. To erase the identifier, clear this site's data in your browser.",
+    confSupp: "Message me on WhatsApp with your card's reference. If you don't have it, give the date, time and style.",
     confBouton: "Ask for deletion on WhatsApp",
     confMessage: "Hello, I want my 2027 card deleted. Reference: ",
   },
@@ -761,11 +762,11 @@ function rendre(x, m, t){
 }
 
 /* ---------- Statistiques anonymes : ne bloquent jamais la page ---------- */
-function identifiant(stockage, cle){ // tiré au hasard, sans lien avec la personne
+function identifiant(){ // numéro de session tiré au hasard, oublié à la fermeture de l'onglet
   const neuf = [...crypto.getRandomValues(new Uint8Array(12))].map(o => o.toString(16).padStart(2, "0")).join("");
-  try { const v = window[stockage].getItem(cle) || neuf; window[stockage].setItem(cle, v); return v; } catch { return neuf; }
+  try { const v = sessionStorage.getItem("carte-session") || neuf; sessionStorage.setItem("carte-session", v); return v; } catch { return neuf; }
 }
-const SESSION = URL_STATS && identifiant("sessionStorage", "carte-session"), VISITEUR = URL_STATS && identifiant("localStorage", "carte-visiteur");
+const SESSION = URL_STATS && identifiant();
 const SOURCE = (() => {
   const utm = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase();
   let ref = ""; try { ref = new URL(document.referrer).hostname; } catch {}
@@ -779,8 +780,8 @@ const contexte = () => ({ session:SESSION, langue:etat.langue, look:etat.look, f
 function suivre(evenement, sortie = ""){
   if (!URL_STATS) return;
   try {
-    fetch(URL_STATS, { method:"POST", mode:"no-cors", keepalive:true, headers:{ "Content-Type":"text/plain" }, body:JSON.stringify({
-      type:"evenement", evenement, sortie, ...contexte(), visiteur:VISITEUR, source:SOURCE,
+    fetch(URL_STATS + "/evenement", { method:"POST", mode:"no-cors", keepalive:true, headers:{ "Content-Type":"text/plain" }, body:JSON.stringify({
+      evenement, sortie, ...contexte(), source:SOURCE,
       appareil:/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "mobile" : "ordinateur", navigateur:navigator.language || "",
     }) }).catch(() => {});
   } catch {}
@@ -800,12 +801,13 @@ function suivreApercu(){ // une fois par session et par look, quand la personne 
 let versionEnvoyee = -1;
 async function conserver(blob){
   if (!URL_STATS || !$("accordGarder").checked || versionEnvoyee === version) return;
-  const v = versionEnvoyee = version, donnees = { type:"carte", ...contexte(), consentement:true, publication:$("accordMontrer").checked };
+  const v = versionEnvoyee = version, donnees = { ...contexte(), consentement:"oui", publication:$("accordMontrer").checked ? "oui" : "non" };
   try { // on envoie la carte finale réduite, jamais la photo originale
     const img = await createImageBitmap(blob), c = toile(1080, 1080 * img.height / img.width);
     c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
-    donnees.image = c.toDataURL("image/jpeg", .82).split(",")[1];
-    const r = await (await fetch(URL_STATS, { method:"POST", headers:{ "Content-Type":"text/plain" }, body:JSON.stringify(donnees) })).json();
+    const corps = new FormData(); for (const [n, x] of Object.entries(donnees)) corps.append(n, x);
+    corps.append("image", await new Promise(ok => c.toBlob(ok, "image/jpeg", .82)), "carte.jpg");
+    const r = await (await fetch(URL_STATS + "/carte", { method:"POST", body:corps })).json();
     if (!r.ok) throw new Error(r.erreur);
     reference = r.reference; afficherReference();
   } catch (e) { console.warn("carte non conservée", e); if (versionEnvoyee === v) versionEnvoyee = -1; }

@@ -11,3 +11,4 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - cartes-2027-stats
