@@ -154,6 +154,11 @@ portfolio:
     - title: "Système de reporting automatisé"
       tag: "Power BI · SQL · SSAS"
       text: "Refonte de la chaîne de reporting d'un grand centre de relation client : collecte automatisée, modèles SSAS optimisés et tableaux de bord Power BI. Résultat : 75 % de temps gagné et 30 à 35 % d'erreurs en moins."
+    - title: "Générateur de cartes Bonne année 2027"
+      tag: "Application web · JavaScript · Canvas"
+      text: "On écrit un nom, on choisit un look, et la carte se dessine en direct : 6 styles, photo ou logo, formats post et story, export en image HD et en vidéo animée. Tout se passe dans le navigateur, sans serveur."
+      link: /cartes-2027/
+      open: "Créer une carte"
     - title: "Kanban de pilotage (WFM)"
       tag: "Outil web · Organisation"
       text: "Tableau Kanban pour une équipe reporting : priorités P0/P1/P2, limite de travail en cours, export, sauvegarde automatique hors ligne."
