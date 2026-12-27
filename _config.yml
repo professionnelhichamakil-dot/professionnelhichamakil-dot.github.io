@@ -12,3 +12,16 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - cartes-2027-stats
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "cartes-2027-test" }
+    values: { sitemap: false }
+  - scope: { path: "cartes-2027-stats" }
+    values: { sitemap: false }
+  - scope: { path: "cv.html" }
+    values: { sitemap: false }
+  - scope: { path: "CV_Hicham_AKIL_ATS.html" }
+    values: { sitemap: false }
+  - scope: { path: "portfolio/EXindex.html" }
+    values: { sitemap: false }
