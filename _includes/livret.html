@@ -1,0 +1,76 @@
+{%- assign t = site.data.livret[page.lang] -%}
+{%- assign d = site.data.duo[page.lang] -%}
+{%- capture commande %}https://wa.me/{{ site.whatsapp }}?text={{ d.livret.message | url_encode | replace: '+', '%20' }}{% endcapture -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}" dir="{{ d.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ t.meta_title }}</title>
+<meta name="description" content="{{ t.meta_description }}">
+<link rel="canonical" href="{{ site.url }}{{ t.url }}">
+<link rel="alternate" hreflang="fr" href="{{ site.url }}{{ site.data.livret.fr.url }}">
+<link rel="alternate" hreflang="ar" href="{{ site.url }}{{ site.data.livret.ar.url }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.data.livret.fr.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t.meta_title }}">
+<meta property="og:description" content="{{ t.lead }}">
+<meta property="og:url" content="{{ site.url }}{{ t.url }}">
+<meta property="og:image" content="{{ site.url }}/livret-amoureux/og-{{ page.lang }}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC629">
+<link rel="icon" href="/compatibilite-amoureuse/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/compatibilite-amoureuse/duo.css">
+<link rel="stylesheet" href="/livret-amoureux/livret.css">
+</head>
+<body class="vente">
+<div class="hero">
+  <header class="tete">
+    <p class="marque">{{ t.marque }}</p>
+    <nav class="langues" aria-label="{{ d.langue }}">
+      <a href="{{ site.data.livret.fr.url }}" lang="fr" hreflang="fr"{% if page.lang == 'fr' %} aria-current="page"{% endif %}>FR</a>
+      <a href="{{ site.data.livret.ar.url }}" lang="ar" hreflang="ar"{% if page.lang == 'ar' %} aria-current="page"{% endif %}>عربي</a>
+    </nav>
+  </header>
+  <div class="accroche">
+    <div>
+      <h1>{{ t.titre }}</h1>
+      <p class="lead">{{ t.lead }}</p>
+      <p class="prix">{{ d.livret.prix }}</p>
+      <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
+    </div>
+    <img src="/livret-amoureux/{{ page.lang }}-1.webp" width="641" height="908" alt="{{ t.couverture }}">
+  </div>
+</div>
+
+<main>
+  <section class="apercu">
+    <h2>{{ t.apercu }}</h2>
+    <p>{{ t.apercu_note }}</p>
+    <ul class="pages" tabindex="0" aria-label="{{ t.apercu }}">
+      {%- for p in t.pages %}
+      <li><img src="/livret-amoureux/{{ page.lang }}-{{ p.n }}.webp" width="641" height="908" loading="lazy" alt=""><p>{{ p.titre }}</p></li>
+      {%- endfor %}
+    </ul>
+  </section>
+
+  <section class="contenu-livret">
+    <div>
+      <h2>{{ t.aussi_titre }}</h2>
+      <ul class="aussi">{% for a in t.aussi %}<li>{{ a }}</li>{% endfor %}</ul>
+      <p>{{ t.distance }}</p>
+    </div>
+    <div>
+      <h2>{{ t.etapes_titre }}</h2>
+      <ol class="etapes">{% for e in t.etapes %}<li>{{ e }}</li>{% endfor %}</ol>
+      <p class="prix">{{ d.livret.prix }}</p>
+      <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
+      <a class="btn" href="{{ d.url }}">{{ t.essai }}</a>
+      <p class="petit">{{ t.note }}</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

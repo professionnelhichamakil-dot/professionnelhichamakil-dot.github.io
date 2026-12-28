@@ -122,6 +122,7 @@
       <img src="{{ base }}/livret-{{ page.lang }}.webp" width="1114" height="513" loading="lazy" alt="{{ t.livret.image }}">
       <p class="prix">{{ t.livret.prix }}</p>
       <a class="btn" target="_blank" rel="noopener" href="https://wa.me/{{ site.whatsapp }}?text={{ t.livret.message | url_encode | replace: '+', '%20' }}">{{ t.livret.bouton }}</a>
+      <a class="lien" href="{{ site.data.livret[page.lang].url }}">{{ t.livret.voir }}</a>
       <p class="note">{{ t.livret.note }}</p>
     </section>
     {%- endif %}

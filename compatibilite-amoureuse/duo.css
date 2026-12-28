@@ -94,6 +94,7 @@ button,input,select{font:inherit;color:inherit}
 .livret .prix{font:400 38px/1.1 var(--titre);margin-top:20px}
 .livret .btn{margin-top:14px;background:#fff;color:var(--encre);border-color:#fff}
 .livret .note{font-size:14.5px}
+.livret .lien{margin-top:8px}
 .livret :focus-visible{outline-color:#fff}
 .calcul{padding-top:34px!important;padding-bottom:48px!important}
 .calcul h2+p{margin-top:8px}

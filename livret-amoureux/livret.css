@@ -1,0 +1,30 @@
+/* Page de vente du livret. Polices, couleurs et boutons viennent de duo.css. */
+.vente .hero{background:#FFC629}
+.vente .langues a{color:var(--encre)}
+.accroche{max-width:1120px;margin:0 auto;padding:18px var(--marge) 0;display:grid;gap:28px;overflow:hidden}
+.vente .prix{font:400 46px/1.1 var(--titre);margin:20px 0 12px}
+.vente .btn+.btn{margin-top:10px}
+/* la couverture sort du bandeau par le bas */
+.accroche img{display:block;width:min(72%,330px);height:auto;aspect-ratio:640/735;object-fit:cover;object-position:top;margin:0 auto}
+.apercu{max-width:1120px;margin:0 auto;padding:44px 0 0}
+.apercu>h2,.apercu>p{padding:0 var(--marge)}
+.apercu>p{margin-top:8px;max-width:60ch}
+.pages{list-style:none;display:flex;gap:16px;overflow-x:auto;padding:22px var(--marge) 16px;scroll-snap-type:x proximity;scroll-padding:0 var(--marge)}
+.pages li{flex:0 0 min(74vw,300px);scroll-snap-align:start}
+.pages img{display:block;width:100%;height:auto;outline:1px solid #DDD6E8}
+.pages p{font-weight:600;margin-top:10px}
+.contenu-livret{max-width:1120px;margin:0 auto;padding:36px var(--marge) calc(56px + env(safe-area-inset-bottom));display:grid;gap:44px}
+.aussi,.etapes{padding:0;margin:16px 0}
+.aussi{list-style:none}
+.aussi li{padding:11px 0;border-bottom:1.5px solid var(--trait)}
+.etapes{padding-inline-start:1.3em;display:grid;gap:10px}
+.etapes li{padding-inline-start:.3em}
+.etapes li::marker{font-weight:600}
+@media (min-width:900px){
+  .accroche{grid-template-columns:1.25fr 1fr;align-items:end;gap:56px;padding-top:28px}
+  .accroche>div{align-self:center;padding-bottom:40px}
+  .accroche h1{font-size:68px}
+  .accroche img{width:360px}
+  .accroche .btn{max-width:360px}
+  .contenu-livret{grid-template-columns:1fr 1fr;gap:72px}
+}
