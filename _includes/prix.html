@@ -1,2 +1,16 @@
-<dl class="prix">{% for p in include.livret.prix %}<div><dt>{{ p.ou }}</dt><dd>{{ p.montant }}</dd></div>{% endfor %}</dl>
-      <p class="prix-note">{{ include.livret.prix_note }}</p>
+{%- comment -%} Le prix n'apparaît qu'après le choix du pays (compatibilite-amoureuse/prix.js). {%- endcomment -%}
+{%- assign l = include.livret -%}
+<div class="tarif">
+  <fieldset>
+    <legend>{{ l.pays }}</legend>
+    <div class="pays">
+      {%- for p in l.prix %}
+      {%- capture texte %}{{ l.message }} {{ p.ou }} ({{ p.montant }}){% endcapture %}
+      <label><input type="radio" name="pays-{{ include.id }}" value="{{ forloop.index0 }}" data-montant="{{ p.montant }}" data-lien="https://wa.me/{{ site.whatsapp }}?text={{ texte | url_encode | replace: '+', '%20' }}"><span>{{ p.ou }}</span></label>
+      {%- endfor %}
+    </div>
+  </fieldset>
+  <p class="prix" aria-live="polite"></p>
+  <a class="btn plein commander" target="_blank" rel="noopener" hidden>{{ l.bouton }}</a>
+  <noscript><a class="btn plein" href="https://wa.me/{{ site.whatsapp }}">{{ l.bouton }}</a></noscript>
+</div>
