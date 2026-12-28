@@ -72,6 +72,7 @@ fr:
     image: "Trois pages d'exemple : la couverture, le calendrier secret et les bons à découper"
     prix: "49 DH"
     bouton: "Commander sur WhatsApp"
+    voir: "Voir des pages du livret"
     note: "Je vous demande vos prénoms et vos dates par WhatsApp, puis je vous envoie le PDF. En français ou en arabe."
     message: "Salam, je veux commander un livret de duo personnalisé."
   portraits:
@@ -198,6 +199,7 @@ ar:
     image: "ثلاث صفحات من المثال: الغلاف والتقويم السري والقسائم"
     prix: "49 درهماً"
     bouton: "الطلب عبر واتساب"
+    voir: "مشاهدة صفحات من الكتيّب"
     note: "أطلب منكما الاسمين والتاريخين عبر واتساب، ثم أرسل إليكما ملف PDF. بالعربية أو بالفرنسية."
     message: "السلام، أريد طلب كتيّب شخصي لثنائي."
   portraits:

@@ -1,0 +1,64 @@
+# Page de vente du livret : /livret-amoureux/ et /ar/livret-amoureux/
+# Le prix et le message WhatsApp viennent du bloc « livret » de _data/duo.yml.
+fr:
+  url: /livret-amoureux/
+  meta_title: "Livret amoureux personnalisé en PDF, à vos deux prénoms"
+  meta_description: "Un livret PDF de 16 pages créé avec vos prénoms et vos dates de naissance : portrait du duo, calendrier de dates secrètes, idées, bons à découper. 49 DH, commande par WhatsApp."
+  marque: "Le livret amoureux"
+  titre: "Seize pages qui ne parlent que de vous deux"
+  lead: "Un livret PDF créé avec vos prénoms et vos dates de naissance. À offrir sur le téléphone ou à imprimer."
+  couverture: "Couverture d'exemple du livret d'Adam et Sara"
+  apercu: "Feuilletez quelques pages"
+  apercu_note: "Exemple avec des prénoms inventés. Les couleurs changent selon vos saisons de naissance."
+  pages:
+    - { n: 3, titre: "Le portrait de votre duo" }
+    - { n: 4, titre: "Une page pour chaque personne" }
+    - { n: 7, titre: "Votre calendrier secret" }
+    - { n: 8, titre: "Douze idées pour l'année" }
+    - { n: 13, titre: "Des bons à découper" }
+  aussi_titre: "Vous y trouverez aussi"
+  aussi:
+    - "Votre dédicace, ou des lignes pour l'écrire à la main"
+    - "Dix questions pour une soirée"
+    - "Cinq messages à recopier"
+    - "Sept jours de petits gestes"
+    - "Une page de souvenirs à remplir ensemble"
+  distance: "Vous vivez loin l'un de l'autre ? Les idées et les bons sont adaptés."
+  etapes_titre: "Comment commander"
+  etapes:
+    - "Écrivez-moi sur WhatsApp avec le bouton ci-dessous."
+    - "Donnez-moi vos deux prénoms, vos dates de naissance, la langue et votre dédicace."
+    - "Nous convenons du règlement, puis je vous envoie le PDF sur WhatsApp."
+  essai: "Essayer d'abord le test gratuit"
+  note: "En français ou en arabe. Réservé aux 18 ans et plus. C'est un jeu : aucun calcul ne mesure l'amour."
+ar:
+  url: /ar/livret-amoureux/
+  meta_title: "كتيّب حب شخصي بصيغة PDF باسميكما"
+  meta_description: "كتيّب PDF من 16 صفحة يُنجز باسميكما وتاريخي ميلادكما: وصف الثنائي، وتقويم بتواريخ سرية، وأفكار، وقسائم للقص. 49 درهماً، والطلب عبر واتساب."
+  marque: "كتيّب الحب"
+  titre: "ست عشرة صفحة عنكما وحدكما"
+  lead: "كتيّب PDF يُنجز باسميكما وتاريخي ميلادكما. هدية على الهاتف أو للطباعة."
+  couverture: "غلاف نموذجي لكتيّب آدم وسارة"
+  apercu: "تصفّحا بعض الصفحات"
+  apercu_note: "نموذج باسمين من نسج الخيال. تتغير الألوان حسب فصلي ميلادكما."
+  pages:
+    - { n: 3, titre: "صفحة تصف ثنائيكما" }
+    - { n: 4, titre: "صفحة لكل واحد منكما" }
+    - { n: 7, titre: "تقويمكما السري" }
+    - { n: 8, titre: "اثنتا عشرة فكرة للسنة" }
+    - { n: 13, titre: "قسائم للقص" }
+  aussi_titre: "وستجدان فيه أيضاً"
+  aussi:
+    - "إهداء بكلماتكما، أو أسطر لكتابته بخط اليد"
+    - "عشرة أسئلة لسهرة واحدة"
+    - "خمس رسائل جاهزة للنسخ"
+    - "سبعة أيام من اللفتات الصغيرة"
+    - "صفحة ذكريات تملآنها معاً"
+  distance: "تفصل بينكما المسافة؟ الأفكار والقسائم تراعي ذلك."
+  etapes_titre: "طريقة الطلب"
+  etapes:
+    - "راسلاني على واتساب بالزر أدناه."
+    - "أرسلا الاسمين وتاريخي الميلاد واللغة ونص الإهداء."
+    - "نتفق على طريقة الدفع، ثم أرسل إليكما ملف PDF عبر واتساب."
+  essai: "تجربة الاختبار المجاني أولاً"
+  note: "بالعربية أو بالفرنسية. مخصص لمن بلغ 18 سنة فما فوق. هذه لعبة: لا توجد عملية حسابية تقيس الحب."
