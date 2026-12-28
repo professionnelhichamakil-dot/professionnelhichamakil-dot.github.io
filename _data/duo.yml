@@ -1,0 +1,356 @@
+# Textes de la page « Compatibilité amoureuse ».
+# {a} et {b} : les deux prénoms. {s} : le score. {r} : ce qui manque pour 100.
+# Dans « idees », pres = le couple se voit souvent, loin = à distance, partout = les deux.
+fr:
+  dir: ltr
+  url: /compatibilite-amoureuse/
+  meta_title: "Compatibilité amoureuse par prénom et date de naissance"
+  meta_description: "Deux prénoms, deux dates de naissance : découvrez votre score, la date secrète de votre duo et des idées originales à vivre à deux. Gratuit, sans inscription."
+  marque: "Compatibilité amoureuse"
+  titre: "Quel duo êtes-vous ?"
+  lead: "Deux prénoms, deux dates de naissance. Vous repartez avec un score, une date secrète et des idées pour vous surprendre."
+  langue: "Langue"
+  vous: "Vous"
+  autre: "Votre moitié"
+  prenom: "Prénom"
+  naissance: "Date de naissance"
+  jour: "Jour"
+  mois: "Mois"
+  annee: "Année"
+  bouton: "Voir notre duo"
+  prive: "Tout est calculé dans votre navigateur. Les prénoms et les dates ne sont envoyés nulle part."
+  jeu: "C'est un jeu : aucun calcul ne mesure l'amour. Réservé aux 18 ans et plus."
+  err_prenom: "Écrivez un prénom."
+  err_date: "Vérifiez cette date : elle n'existe pas ou elle est incomplète."
+  err_age: "Ce jeu est réservé aux 18 ans et plus."
+  mois_noms: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
+  saisons: { h: "Hiver", p: "Printemps", e: "Été", a: "Automne" }
+  aria_score: "Score du duo {a} et {b} : {s} %"
+  paliers: ["De quoi vous surprendre longtemps.", "Une belle entente, avec ce qu'il faut de piquant.", "Presque la même encre."]
+  force: "Votre force"
+  attention: "À surveiller"
+  partager: "Partager notre duo"
+  enregistrer: "Enregistrer l'image"
+  enregistre: "Image enregistrée. Regardez dans vos téléchargements."
+  image_erreur: "L'image n'a pas pu être créée. Fermez d'autres onglets, puis réessayez."
+  partage_texte: "Voici notre duo. Et le vôtre ?"
+  dates_titre: "Deux dates rien qu'à vous"
+  secrete: "Votre date secrète"
+  secrete_texte: "Le milieu exact entre vos deux anniversaires. Personne ne pensera à vous la souhaiter : fêtez-la à deux."
+  secrete_meme: "Vos anniversaires tombent le même jour. Votre date secrète est donc à l'opposé de l'année : un second anniversaire commun."
+  jalon: "Vos {n} jours à deux"
+  jalon_texte: "Ce jour-là, en additionnant vos deux vies, vous aurez vécu {n} jours. Un bon prétexte pour un gâteau."
+  agenda: "Ajouter à mon agenda"
+  agenda_titre: "Notre date secrète"
+  idees_titre: "Pour sortir de l'ordinaire"
+  idees_lead: "Une idée de chaque sorte, choisie pour votre duo."
+  pres: "On se voit souvent"
+  loin: "On est à distance"
+  encore: "Une autre idée"
+  copier: "Copier"
+  copie: "Copié"
+  whatsapp: "Envoyer sur WhatsApp"
+  cats: { sortie: "Un moment à vivre", geste: "Une attention", message: "Un message à envoyer", question: "Une question à se poser" }
+  score_titre: "D'où vient ce score ?"
+  score_lead: "Quatre ingrédients, toujours les mêmes. Le même duo obtient toujours le même résultat."
+  ing: { noms: "Vos prénoms", saisons: "Vos saisons", chiffres: "Vos chiffres", hasard: "La part du hasard" }
+  noms_communes: "Lettres en commun : {l}"
+  noms_aucune: "Aucune lettre en commun, vous vous complétez"
+  noms_alphabets: "Deux alphabets différents, déjà original"
+  saisons_note: "{x} et {y}"
+  chiffres_note: "{x} et {y}, la somme des chiffres de vos dates"
+  hasard_note: "Il faut bien lui laisser une place"
+  recommencer: "Essayer un autre duo"
+  commerce_titre: "Vous avez un commerce ?"
+  commerce_texte: "Je crée une page comme celle-ci pour vos offres, votre menu ou vos réservations."
+  commerce_bouton: "Demander un exemple sur WhatsApp"
+  commerce_message: "Salam, j'ai vu votre page de compatibilité amoureuse, je veux un exemple pour mon commerce."
+  portraits:
+    hh: ["Feu de cheminée", "Deux hivers. Dehors il fait froid, chez vous il fait bon : vous savez faire d'une soirée ordinaire un refuge.", "Vous êtes bien ensemble sans rien prévoir.", "À force de rester au chaud, on oublie de sortir. Une surprise dehors par mois suffit."]
+    pp: ["Premiers bourgeons", "Deux printemps. Vous commencez mille choses avec le même enthousiasme, et la suivante vous attire déjà.", "Vous n'êtes jamais à court d'idées.", "Finissez un projet à deux avant d'en ouvrir un autre."]
+    ee: ["Plein soleil", "Deux étés. Ça rit fort, ça parle en même temps, et tout le monde vous entend arriver.", "Votre énergie entraîne les autres.", "Gardez un peu d'ombre : une soirée calme, rien qu'à vous."]
+    aa: ["Pluie sur la vitre", "Deux automnes. Vous aimez les longues conversations, les détails et les silences qui ne gênent personne.", "Vous vous écoutez vraiment.", "Dites aussi les choses légères, pas seulement les importantes."]
+    hp: ["Le dégel", "L'hiver et le printemps. L'un prend son temps, l'autre pousse la porte, et la glace finit par fondre.", "Vous avancez ensemble sans vous brusquer.", "N'interprétez pas un silence : posez la question."]
+    he: ["Le grand écart", "L'hiver et l'été. Tout vous oppose sur le papier, et c'est justement ce qui entretient la curiosité.", "Vous vous montrez des mondes différents.", "Cherchez un rythme à mi-chemin, qui n'appartient qu'à vous deux."]
+    ha: ["La couverture partagée", "L'automne et l'hiver. Vous connaissez l'art des longues soirées. Reste à savoir qui tire la couverture.", "La confiance s'installe vite, et elle reste.", "Changez une habitude par mois, même petite."]
+    pe: ["Les longues soirées", "Le printemps et l'été. Les jours rallongent, et vos soirées aussi : personne ne veut rentrer en premier.", "Avec vous, un rien devient une fête.", "Parlez aussi des sujets sérieux, avant qu'ils n'insistent."]
+    pa: ["Les deux équinoxes", "Le printemps et l'automne. Un départ et un retour : vous êtes à égale distance du chaud et du froid.", "Vous trouvez l'équilibre là où d'autres se disputent.", "À force d'équilibre, on n'ose plus trancher. Décidez à tour de rôle."]
+    ea: ["L'été indien", "L'été et l'automne. De la chaleur au moment où personne n'en attend plus : c'est tout votre charme.", "Vous savez faire durer les bonnes choses.", "Ne regardez pas trop en arrière : prévoyez un souvenir à venir."]
+  idees:
+    sortie:
+      pres:
+        - ["Les rôles échangés", "{b} choisit le lieu, vous choisissez l'heure. Personne ne dit rien à l'autre avant le départ."]
+        - ["La photo refaite", "Retournez à l'endroit de votre première photo ensemble et refaites-la : même pose, même sourire."]
+        - ["Touristes chez vous", "Passez deux heures dans votre ville comme si vous la découvriez. Carte postale, photo floue et souvenir inutile obligatoires."]
+        - ["Le défi du souk", "Le même petit billet pour chacun, dix minutes au marché : trouvez l'objet qui ressemble le plus à l'autre."]
+        - ["Le cinquième arrêt", "Prenez le premier bus ou train qui passe, descendez au cinquième arrêt et trouvez le meilleur thé du coin."]
+        - ["Le thermos de l'aube", "Un petit-déjeuner dehors, au lever du soleil. Presque personne ne le fait, tout le monde s'en souvient."]
+      loin:
+        - ["Même recette, deux cuisines", "Cuisinez le même plat en appel vidéo, sans montrer le résultat avant la fin. Le plus raté choisit la prochaine recette."]
+        - ["La promenade d'une seule couleur", "Marchez chacun dans votre ville pendant un appel et photographiez tout ce qui est jaune. Comparez à la fin."]
+        - ["Le guide de ma rue", "Faites visiter votre rue en vidéo comme un guide professionnel, anecdotes inventées comprises."]
+        - ["La même lune", "À la même heure, sortez regarder la lune et envoyez-vous la photo. Même floue, c'est la même."]
+    geste:
+      pres:
+        - ["Le mot dans la poche", "Glissez un mot de cinq mots, pas un de plus, dans une veste qui ne sera portée que la semaine prochaine."]
+        - ["Le cadeau d'il y a longtemps", "Offrez une chose citée une seule fois, il y a des mois. Commencez dès ce soir à noter ces petites phrases."]
+        - ["Le bocal du dimanche", "Chaque dimanche, écrivez un bon moment de la semaine sur un papier. Ouvrez le bocal le jour de votre date secrète."]
+        - ["La corvée disparue", "Faites en secret la tâche que votre moitié déteste le plus. Ne dites rien, attendez la question."]
+        - ["Le menu à deux noms", "Préparez un dîner simple et écrivez un vrai menu : chaque plat porte le nom d'un de vos souvenirs."]
+      loin:
+        - ["La lettre qui attend une réponse", "Envoyez une vraie lettre avec une question à la fin. La réponse doit revenir par la poste."]
+        - ["Trois enveloppes", "Préparez-en trois : « ouvre quand tu ris », « ouvre quand tu doutes », « ouvre quand il pleut »."]
+        - ["La voix du matin", "Enregistrez le soir un vocal de trente secondes, à écouter au réveil. Racontez un détail, pas toute la journée."]
+        - ["Le goûter livré", "Faites livrer son goûter préféré à l'heure où la journée devient longue."]
+    message:
+      partout:
+        - ["{b}, question sérieuse : quel moment de cette semaine voudrais-tu revivre ? Moi, j'ai déjà ma réponse."]
+        - ["Aujourd'hui j'ai pensé à toi à cause d'une chose ridicule. Devine laquelle, tu as trois essais."]
+        - ["{b}, garde-moi samedi de 17 h à 19 h. Je ne dirai rien d'autre."]
+        - ["Il y a trois choses que j'aime chez toi et que je ne t'ai jamais dites. Je commence par la première ce soir."]
+        - ["Un jeu nous donne {s} %. Je propose qu'on s'occupe des {r} % restants ce week-end."]
+        - ["{b}, si notre histoire avait un titre, ce serait quoi ? Interdit de répondre « je ne sais pas »."]
+    question:
+      partout:
+        - ["Quelle habitude à nous voudrais-tu garder dans vingt ans ?"]
+        - ["Quel jour ordinaire avec moi est resté dans ta mémoire sans que je le sache ?"]
+        - ["Qu'est-ce que je fais sans y penser et qui te fait du bien ?"]
+        - ["Si on avait une journée entière sans téléphone, on commencerait par quoi ?"]
+        - ["Qu'as-tu envie d'apprendre avec moi cette année ?"]
+        - ["De quoi as-tu besoin les jours où tu ne dis rien ?"]
+
+ar:
+  dir: rtl
+  url: /ar/compatibilite-amoureuse/
+  meta_title: "توافق الحب بالاسم وتاريخ الميلاد"
+  meta_description: "اسمان وتاريخا ميلاد: اكتشفا نسبة توافقكما، وتاريخكما السري، وأفكاراً مبتكرة تعيشانها معاً. مجاناً ودون تسجيل."
+  marque: "توافق الحب"
+  titre: "أي ثنائي أنتما؟"
+  lead: "اسمان وتاريخا ميلاد. النتيجة: نسبة توافق، وتاريخ سري، وأفكار ليفاجئ كل منكما الآخر."
+  langue: "اللغة"
+  vous: "أنت"
+  autre: "نصفك الآخر"
+  prenom: "الاسم"
+  naissance: "تاريخ الميلاد"
+  jour: "اليوم"
+  mois: "الشهر"
+  annee: "السنة"
+  bouton: "اكتشاف الثنائي"
+  prive: "كل الحسابات تتم داخل متصفحك. لا تُرسَل الأسماء ولا التواريخ إلى أي مكان."
+  jeu: "هذه لعبة: لا توجد عملية حسابية تقيس الحب. مخصصة لمن بلغ 18 سنة فما فوق."
+  err_prenom: "المرجو كتابة الاسم."
+  err_date: "المرجو التحقق من التاريخ: إنه غير موجود أو غير مكتمل."
+  err_age: "هذه اللعبة مخصصة لمن بلغ 18 سنة فما فوق."
+  mois_noms: [يناير, فبراير, مارس, أبريل, ماي, يونيو, يوليوز, غشت, شتنبر, أكتوبر, نونبر, دجنبر]
+  saisons: { h: "الشتاء", p: "الربيع", e: "الصيف", a: "الخريف" }
+  aria_score: "نسبة توافق {a} و {b}: {s}%"
+  paliers: ["ما يكفي من المفاجآت لوقت طويل.", "انسجام جميل، مع لمسة من التشويق.", "لونان يكادان يصبحان لوناً واحداً."]
+  force: "نقطة قوتكما"
+  attention: "ما يستحق الانتباه"
+  partager: "مشاركة النتيجة"
+  enregistrer: "حفظ الصورة"
+  enregistre: "تم حفظ الصورة. ستجدها في مجلد التنزيلات."
+  image_erreur: "تعذّر إنشاء الصورة. المرجو إغلاق نوافذ أخرى ثم إعادة المحاولة."
+  partage_texte: "هذه نتيجتنا. وماذا عنكما؟"
+  dates_titre: "تاريخان لكما وحدكما"
+  secrete: "تاريخكما السري"
+  secrete_texte: "إنه منتصف المسافة تماماً بين عيدي ميلادكما. لن يخطر على بال أحد أن يهنئكما به: احتفلا به معاً."
+  secrete_meme: "عيدا ميلادكما في اليوم نفسه. لذلك يقع تاريخكما السري في الجهة المقابلة من السنة: عيد ثانٍ مشترك."
+  jalon: "{n} يوم لكما معاً"
+  jalon_texte: "في ذلك اليوم، يصل مجموع أيام حياتكما إلى {n} يوم. مناسبة جيدة لتقاسم كعكة."
+  agenda: "إضافة إلى التقويم"
+  agenda_titre: "تاريخنا السري"
+  idees_titre: "للخروج عن المألوف"
+  idees_lead: "فكرة من كل نوع، مختارة لهذا الثنائي."
+  pres: "نلتقي كثيراً"
+  loin: "تفصل بيننا المسافة"
+  encore: "فكرة أخرى"
+  copier: "نسخ"
+  copie: "تم النسخ"
+  whatsapp: "إرسال عبر واتساب"
+  cats: { sortie: "لحظة تعيشانها", geste: "لفتة جميلة", message: "رسالة جاهزة للإرسال", question: "سؤال تطرحانه" }
+  score_titre: "من أين جاءت هذه النسبة؟"
+  score_lead: "أربعة عناصر لا تتغير. الثنائي نفسه يحصل دائماً على النتيجة نفسها."
+  ing: { noms: "الاسمان", saisons: "الفصلان", chiffres: "الرقمان", hasard: "نصيب الصدفة" }
+  noms_communes: "الحروف المشتركة: {l}"
+  noms_aucune: "لا حروف مشتركة، كل اسم يكمل الآخر"
+  noms_alphabets: "أبجديتان مختلفتان، وهذا وحده مبتكر"
+  saisons_note: "{x} و{y}"
+  chiffres_note: "{x} و {y}، مجموع أرقام تاريخي الميلاد"
+  hasard_note: "لا بد أن نترك لها مكاناً"
+  recommencer: "تجربة ثنائي آخر"
+  commerce_titre: "هل لديك محل تجاري؟"
+  commerce_texte: "أنشئ لك صفحة مثل هذه لعروضك أو قائمتك أو حجوزاتك."
+  commerce_bouton: "اطلب مثالاً على واتساب"
+  commerce_message: "السلام، رأيت صفحة توافق الحب، أريد مثالاً لمحلي التجاري."
+  portraits:
+    hh: ["نار المدفأة", "شتاءان. البرد في الخارج والدفء عندكما: تحوّلان مساءً عادياً إلى ملاذ.", "ترتاحان معاً دون أي تخطيط.", "كثرة الدفء تُنسيكما الخروج. مفاجأة واحدة خارج البيت كل شهر تكفي."]
+    pp: ["أول البراعم", "ربيعان. تبدآن ألف مشروع بالحماس نفسه، والمشروع التالي يناديكما منذ الآن.", "لا تنفد أفكاركما أبداً.", "أكملا مشروعاً واحداً معاً قبل فتح مشروع آخر."]
+    ee: ["شمس الظهيرة", "صيفان. ضحك عالٍ وكلام في الوقت نفسه، والجميع يسمع وصولكما.", "طاقتكما تنتقل إلى من حولكما.", "اتركا مكاناً للظل: أمسية هادئة لكما وحدكما."]
+    aa: ["مطر على النافذة", "خريفان. تحبان الأحاديث الطويلة والتفاصيل والصمت الذي لا يزعج أحداً.", "كل واحد منكما يصغي إلى الآخر حقاً.", "قولا الأشياء الخفيفة أيضاً، لا المهمة فقط."]
+    hp: ["ذوبان الجليد", "الشتاء والربيع. أحدكما يأخذ وقته والآخر يطرق الباب، وفي النهاية يذوب الجليد.", "تتقدمان معاً دون استعجال.", "لا تفسّرا الصمت: اطرحا السؤال."]
+    he: ["البعيدان القريبان", "الشتاء والصيف. كل شيء يفرّق بينكما على الورق، وهذا بالضبط ما يُبقي الفضول حياً.", "يكشف كل منكما للآخر عالماً مختلفاً.", "ابحثا عن إيقاع في منتصف الطريق، يخصّكما وحدكما."]
+    ha: ["غطاء واحد لاثنين", "الخريف والشتاء. تتقنان فن السهرات الطويلة، ويبقى السؤال: من يسحب الغطاء؟", "الثقة بينكما تأتي بسرعة وتبقى.", "غيّرا عادة واحدة كل شهر، ولو كانت صغيرة."]
+    pe: ["السهرات الطويلة", "الربيع والصيف. النهار يطول وسهراتكما أيضاً: لا أحد يريد العودة أولاً.", "معكما يتحول أبسط شيء إلى حفلة.", "تحدثا في الأمور الجدية أيضاً، قبل أن تفرض نفسها."]
+    pa: ["الاعتدالان", "الربيع والخريف. بداية وعودة: أنتما على المسافة نفسها من الحر والبرد.", "تجدان التوازن حيث يتخاصم غيركما.", "كثرة التوازن تؤخر القرار. قرّرا بالتناوب."]
+    ea: ["صيف متأخر", "الصيف والخريف. دفء يأتي حين لا ينتظره أحد: هذا هو سحركما.", "تعرفان كيف تدوم الأشياء الجميلة.", "لا تنظرا كثيراً إلى الوراء: خططا لذكرى قادمة."]
+  idees:
+    sortie:
+      pres:
+        - ["تبادل الأدوار", "اختيار المكان على {b}، واختيار الساعة عليك. لا أحد يكشف شيئاً قبل الانطلاق."]
+        - ["الصورة نفسها من جديد", "عودا إلى مكان أول صورة لكما معاً وأعيدا التقاطها: الوقفة نفسها والابتسامة نفسها."]
+        - ["سائحان في مدينتكما", "تجوّلا ساعتين في مدينتكما كأنكما تكتشفانها لأول مرة. البطاقة البريدية والصورة المهزوزة والتذكار عديم الفائدة أمور إجبارية."]
+        - ["تحدي السوق", "ورقة نقدية صغيرة لكل واحد وعشر دقائق في السوق: ابحثا عن الشيء الأكثر شبهاً بالآخر."]
+        - ["المحطة الخامسة", "اركبا أول حافلة أو قطار، وانزلا في المحطة الخامسة، وابحثا عن أفضل شاي في الحي."]
+        - ["فطور الفجر", "فطور في الهواء الطلق عند شروق الشمس. قليلون من يفعلون ذلك، ولا أحد ينساه."]
+      loin:
+        - ["وصفة واحدة ومطبخان", "اطبخا الطبق نفسه في مكالمة فيديو دون إظهار النتيجة قبل النهاية. صاحب الطبق الأسوأ يختار الوصفة القادمة."]
+        - ["نزهة بلون واحد", "تمشّيا أثناء مكالمة، كل واحد في مدينته، وصوّرا كل ما هو أصفر. قارنا الصور في النهاية."]
+        - ["مرشد سياحي في الحي", "جولة بالفيديو في شارعك بأسلوب مرشد سياحي محترف، مع قصص من نسج الخيال."]
+        - ["القمر نفسه", "اخرجا في الساعة نفسها لمشاهدة القمر وتبادلا الصورة. حتى إن كانت غير واضحة، فهو القمر نفسه."]
+    geste:
+      pres:
+        - ["ورقة في الجيب", "رسالة من خمس كلمات لا أكثر، مخبأة في جيب معطف لن يُلبس إلا الأسبوع القادم."]
+        - ["هدية من كلام قديم", "إهداء شيء ذُكر مرة واحدة فقط قبل شهور. يمكن البدء هذا المساء بتدوين تلك الجمل الصغيرة."]
+        - ["مرطبان الأحد", "كل يوم أحد، اكتبا لحظة جميلة من الأسبوع على ورقة. افتحا المرطبان يوم تاريخكما السري."]
+        - ["المهمة المختفية", "إنجاز المهمة المنزلية التي يكرهها نصفك الآخر أكثر من غيرها، سراً ودون كلام، ثم انتظار السؤال."]
+        - ["قائمة طعام باسمين", "عشاء بسيط مع قائمة طعام حقيقية مكتوبة باليد: كل طبق يحمل اسم ذكرى من ذكرياتكما."]
+      loin:
+        - ["رسالة تنتظر الرد", "رسالة ورقية حقيقية تنتهي بسؤال. يجب أن يعود الجواب بالبريد."]
+        - ["ثلاثة أظرف", "تحضير ثلاثة أظرف: «يُفتح عند الضحك»، «يُفتح عند الشك»، «يُفتح عند المطر»."]
+        - ["صوت الصباح", "تسجيل صوتي من ثلاثين ثانية في المساء، يُسمع عند الاستيقاظ. تفصيل صغير واحد، لا ملخص اليوم كله."]
+        - ["وجبة خفيفة تصل فجأة", "طلب الوجبة الخفيفة المفضلة لنصفك الآخر لتصل في الساعة التي يطول فيها النهار."]
+    message:
+      partout:
+        - ["{b}، سؤال جدي: ما اللحظة التي تستحق أن نعيشها من جديد هذا الأسبوع؟ أنا عندي جوابي."]
+        - ["اليوم خطرت على بالي بسبب شيء مضحك جداً. ما هو؟ أمامك ثلاث محاولات."]
+        - ["{b}، موعدنا يوم السبت من الخامسة إلى السابعة مساءً. لن أقول أكثر من ذلك."]
+        - ["هناك ثلاثة أشياء أحبها فيك ولم أقلها لك من قبل. سأبدأ بالأول هذا المساء."]
+        - ["لعبة أعطتنا {s}%. أقترح أن نهتم بنسبة {r}% الباقية في نهاية الأسبوع."]
+        - ["{b}، لو كان لقصتنا عنوان، فماذا سيكون؟ جواب «لا أعرف» ممنوع."]
+    question:
+      partout:
+        - ["ما العادة التي تجمعنا ونريد أن نحافظ عليها بعد عشرين سنة؟"]
+        - ["أي يوم عادي معي بقي في ذاكرتك دون أن أعرف؟"]
+        - ["ما الشيء الذي أفعله دون تفكير ويُشعرك بالراحة؟"]
+        - ["لو كان لدينا يوم كامل دون هاتف، فبماذا نبدأ؟"]
+        - ["ماذا يمكن أن نتعلم معاً هذه السنة؟"]
+        - ["ما الذي يساعدك في أيام الصمت؟"]
+
+en:
+  dir: ltr
+  url: /compatibilite-amoureuse/en/
+  meta_title: "Love compatibility by first name and date of birth"
+  meta_description: "Two first names, two dates of birth: get your score, your pair's secret date and original ideas to try together. Free, no sign-up."
+  marque: "Love compatibility"
+  titre: "What kind of pair are you?"
+  lead: "Two first names, two dates of birth. You leave with a score, a secret date and ideas to surprise each other."
+  langue: "Language"
+  vous: "You"
+  autre: "Your other half"
+  prenom: "First name"
+  naissance: "Date of birth"
+  jour: "Day"
+  mois: "Month"
+  annee: "Year"
+  bouton: "See our pair"
+  prive: "Everything is worked out in your browser. Names and dates are not sent anywhere."
+  jeu: "This is a game: no calculation can measure love. For ages 18 and over."
+  err_prenom: "Enter a first name."
+  err_date: "Check this date: it doesn't exist or it is incomplete."
+  err_age: "This game is for ages 18 and over."
+  mois_noms: [January, February, March, April, May, June, July, August, September, October, November, December]
+  saisons: { h: "Winter", p: "Spring", e: "Summer", a: "Autumn" }
+  aria_score: "Score for {a} and {b}: {s}%"
+  paliers: ["Plenty left to surprise each other with.", "A lovely match, with just enough spice.", "Almost the same ink."]
+  force: "Your strength"
+  attention: "Watch out for"
+  partager: "Share our pair"
+  enregistrer: "Save the image"
+  enregistre: "Image saved. Look in your downloads."
+  image_erreur: "The image could not be created. Close some other tabs, then try again."
+  partage_texte: "Here is our pair. What about yours?"
+  dates_titre: "Two dates that are only yours"
+  secrete: "Your secret date"
+  secrete_texte: "The exact midpoint between your two birthdays. Nobody will think to congratulate you, so celebrate it together."
+  secrete_meme: "Your birthdays fall on the same day. So your secret date sits on the opposite side of the year: a second shared birthday."
+  jalon: "Your {n} days together"
+  jalon_texte: "On that day, your two lives added together reach {n} days. A good excuse for cake."
+  agenda: "Add to my calendar"
+  agenda_titre: "Our secret date"
+  idees_titre: "Something out of the ordinary"
+  idees_lead: "One idea of each kind, picked for your pair."
+  pres: "We meet often"
+  loin: "We live far apart"
+  encore: "Another idea"
+  copier: "Copy"
+  copie: "Copied"
+  whatsapp: "Send on WhatsApp"
+  cats: { sortie: "A moment to share", geste: "A kind gesture", message: "A message to send", question: "A question to ask" }
+  score_titre: "Where does the score come from?"
+  score_lead: "Four ingredients, always the same. The same pair always gets the same result."
+  ing: { noms: "Your names", saisons: "Your seasons", chiffres: "Your numbers", hasard: "A touch of chance" }
+  noms_communes: "Letters in common: {l}"
+  noms_aucune: "No letters in common, you complete each other"
+  noms_alphabets: "Two different alphabets, original already"
+  saisons_note: "{x} and {y}"
+  chiffres_note: "{x} and {y}, the sum of the digits in your dates"
+  hasard_note: "It deserves a place too"
+  recommencer: "Try another pair"
+  commerce_titre: "Do you own a business?"
+  commerce_texte: "I can create a page like this for your offers, menu or bookings."
+  commerce_bouton: "Ask for an example on WhatsApp"
+  commerce_message: "Hello, I saw your love compatibility page, I would like an example for my business."
+  portraits:
+    hh: ["Fireside", "Two winters. It is cold outside and warm at yours: you can turn an ordinary evening into a shelter.", "You are happy together with nothing planned.", "Staying warm makes you forget to go out. One outdoor surprise a month is enough."]
+    pp: ["First buds", "Two springs. You start a thousand things with the same excitement, and the next one is already calling.", "You never run out of ideas.", "Finish one project together before opening another."]
+    ee: ["Full sun", "Two summers. Loud laughter, two people talking at once, and everyone hears you arrive.", "Your energy carries other people along.", "Keep a little shade: one quiet evening, just for you."]
+    aa: ["Rain on the window", "Two autumns. You love long conversations, small details and silences that bother nobody.", "You really listen to each other.", "Say the light things too, not only the important ones."]
+    hp: ["The thaw", "Winter and spring. One takes their time, the other pushes the door, and the ice melts in the end.", "You move forward together without rushing.", "Don't read into a silence: ask the question."]
+    he: ["Poles apart", "Winter and summer. On paper you are opposites, and that is exactly what keeps you curious.", "You show each other different worlds.", "Look for a rhythm halfway, one that belongs only to you two."]
+    ha: ["One blanket for two", "Autumn and winter. You have mastered the long evening in. The only question is who steals the blanket.", "Trust comes quickly, and it stays.", "Change one habit a month, even a small one."]
+    pe: ["Long evenings", "Spring and summer. The days get longer and so do your evenings: nobody wants to go home first.", "With you, the smallest thing becomes a party.", "Talk about serious things too, before they insist."]
+    pa: ["Two equinoxes", "Spring and autumn. A departure and a return: you stand at equal distance from hot and cold.", "You find balance where others argue.", "Too much balance and nobody decides. Take turns."]
+    ea: ["Indian summer", "Summer and autumn. Warmth just when nobody expects it any more: that is your charm.", "You know how to make good things last.", "Don't look back too much: plan a memory still to come."]
+  idees:
+    sortie:
+      pres:
+        - ["Swapped roles", "{b} picks the place, you pick the time. Neither says a word before you leave."]
+        - ["The photo, again", "Go back to where your first photo together was taken and redo it: same pose, same smile."]
+        - ["Tourists at home", "Spend two hours in your own town as if you had just arrived. Postcard, blurry photo and useless souvenir are compulsory."]
+        - ["The market challenge", "The same small note each and ten minutes at the market: find the object most like the other person."]
+        - ["The fifth stop", "Take the first bus or train that comes, get off at the fifth stop and find the best tea nearby."]
+        - ["Dawn in a flask", "Breakfast outside at sunrise. Hardly anyone does it, and everyone remembers it."]
+      loin:
+        - ["One recipe, two kitchens", "Cook the same dish on a video call without showing the result until the end. The worst one picks the next recipe."]
+        - ["A walk in one colour", "Each walk through your own town during a call and photograph everything yellow. Compare at the end."]
+        - ["A guide to my street", "Give a video tour of your street like a professional guide, made-up stories included."]
+        - ["The same moon", "At the same hour, go out, look at the moon and send each other the photo. Even blurry, it is the same one."]
+    geste:
+      pres:
+        - ["The note in the pocket", "Slip a note of five words, not one more, into a jacket that won't be worn until next week."]
+        - ["The gift from long ago", "Give something that was mentioned only once, months ago. Start writing those little remarks down tonight."]
+        - ["The Sunday jar", "Every Sunday, write one good moment from the week on a slip of paper. Open the jar on your secret date."]
+        - ["The vanished chore", "Secretly do the chore your other half hates most. Say nothing and wait for the question."]
+        - ["The menu with two names", "Make a simple dinner and write a proper menu: each dish is named after one of your memories."]
+      loin:
+        - ["The letter that wants an answer", "Send a real letter with a question at the end. The answer has to come back by post."]
+        - ["Three envelopes", "Prepare three: “open when you laugh”, “open when you doubt”, “open when it rains”."]
+        - ["The morning voice", "Record thirty seconds in the evening, to be heard on waking. Tell one detail, not the whole day."]
+        - ["The snack delivery", "Have their favourite snack delivered at the hour when the day starts to drag."]
+    message:
+      partout:
+        - ["{b}, serious question: which moment from this week would you live again? I already have my answer."]
+        - ["Something ridiculous made me think of you today. Guess what it was, you have three tries."]
+        - ["{b}, keep Saturday from 5 to 7 pm for me. That is all I will say."]
+        - ["There are three things I love about you that I have never told you. I will start with the first one tonight."]
+        - ["A game gave us {s}%. I suggest we work on the other {r}% this weekend."]
+        - ["{b}, if our story had a title, what would it be? “I don't know” is not allowed."]
+    question:
+      partout:
+        - ["Which of our habits would you like to keep in twenty years?"]
+        - ["Which ordinary day with me stayed in your memory without my knowing?"]
+        - ["What do I do without thinking that makes you feel good?"]
+        - ["If we had a whole day without phones, what would we do first?"]
+        - ["What would you like to learn with me this year?"]
+        - ["What do you need on the days when you say nothing?"]

@@ -18,3 +18,7 @@ Pour ajouter un projet, une compétence ou un service, copiez un bloc existant d
 - `ar/...` : les mêmes pages en arabe
 - `_layouts/`, `_includes/` : gabarits des pages
 - `assets/` : style et script
+
+## Compatibilité amoureuse
+
+`/compatibilite-amoureuse/` (français), `/ar/compatibilite-amoureuse/` (arabe) et `/compatibilite-amoureuse/en/` (anglais). Tous les textes sont dans `_data/duo.yml`, la page dans `_includes/duo.html`, le calcul et le dessin dans `compatibilite-amoureuse/duo.js`. Aucune donnée n'est envoyée.

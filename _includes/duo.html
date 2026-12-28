@@ -1,0 +1,139 @@
+{%- assign t = site.data.duo[page.lang] -%}
+{%- assign base = "/compatibilite-amoureuse" -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}" dir="{{ t.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ t.meta_title }}</title>
+<meta name="description" content="{{ t.meta_description }}">
+<link rel="canonical" href="{{ site.url }}{{ t.url }}">
+{%- for l in site.data.duo %}
+<link rel="alternate" hreflang="{{ l[0] }}" href="{{ site.url }}{{ l[1].url }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.data.duo.fr.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t.meta_title }}">
+<meta property="og:description" content="{{ t.lead }}">
+<meta property="og:url" content="{{ site.url }}{{ t.url }}">
+<meta property="og:image" content="{{ site.url }}{{ base }}/og-{{ page.lang }}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F3FA">
+<link rel="icon" href="{{ base }}/icone.svg" type="image/svg+xml">
+<link rel="preload" href="{{ base }}/fonts/lalezar-{% if page.lang == 'ar' %}arabic{% else %}latin{% endif %}.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ base }}/duo.css">
+</head>
+<body>
+<header class="tete">
+  <p class="marque">{{ t.marque }}</p>
+  <nav class="langues" aria-label="{{ t.langue }}">
+    <a href="{{ site.data.duo.fr.url }}" lang="fr" hreflang="fr"{% if page.lang == 'fr' %} aria-current="page"{% endif %}>FR</a>
+    <a href="{{ site.data.duo.ar.url }}" lang="ar" hreflang="ar"{% if page.lang == 'ar' %} aria-current="page"{% endif %}>عربي</a>
+    <a href="{{ site.data.duo.en.url }}" lang="en" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+  </nav>
+</header>
+
+<main class="page" id="page">
+  <div class="scene"><canvas id="scene" aria-hidden="true"></canvas></div>
+
+  <form class="saisie" id="form" novalidate autocomplete="off">
+    <h1>{{ t.titre }}</h1>
+    <p class="lead">{{ t.lead }}</p>
+    {%- assign cles = "a,b" | split: "," %}
+    {%- for k in cles %}
+    <fieldset class="qui qui-{{ k }}" data-qui="{{ k }}">
+      <legend>{% if k == 'a' %}{{ t.vous }}{% else %}{{ t.autre }}{% endif %}</legend>
+      <label class="nom"><span>{{ t.prenom }}</span>
+        <input type="text" id="nom-{{ k }}" maxlength="24" autocapitalize="words" spellcheck="false" dir="auto" aria-describedby="err-{{ k }}"></label>
+      <div class="date" role="group" aria-label="{{ t.naissance }}">
+        <label><span>{{ t.jour }}</span><input type="text" id="jour-{{ k }}" inputmode="numeric" maxlength="2" placeholder="14" aria-describedby="err-{{ k }}"></label>
+        <label><span>{{ t.mois }}</span><select id="mois-{{ k }}" aria-describedby="err-{{ k }}"><option value=""></option>
+          {%- for m in t.mois_noms %}<option value="{{ forloop.index }}">{{ m }}</option>{% endfor %}</select></label>
+        <label><span>{{ t.annee }}</span><input type="text" id="annee-{{ k }}" inputmode="numeric" maxlength="4" placeholder="1995" aria-describedby="err-{{ k }}"></label>
+      </div>
+      <p class="erreur" id="err-{{ k }}" role="alert"></p>
+    </fieldset>
+    {%- endfor %}
+    <button class="btn plein" type="submit">{{ t.bouton }}</button>
+    <p class="petit">{{ t.prive }}</p>
+    <p class="petit">{{ t.jeu }}</p>
+  </form>
+
+  <div class="resultat" id="resultat" hidden>
+    <section class="portrait">
+      <p class="palier" id="palier"></p>
+      <h2 id="duo-nom" tabindex="-1"></h2>
+      <p class="lead" id="duo-texte"></p>
+      <dl class="traits">
+        <div><dt>{{ t.force }}</dt><dd id="duo-force"></dd></div>
+        <div><dt>{{ t.attention }}</dt><dd id="duo-attention"></dd></div>
+      </dl>
+      <div class="actions">
+        <button class="btn plein" type="button" id="partager">{{ t.partager }}</button>
+        <button class="btn" type="button" id="enregistrer">{{ t.enregistrer }}</button>
+      </div>
+      <p class="petit" id="info" role="status"></p>
+    </section>
+
+    <section class="dates">
+      <h2>{{ t.dates_titre }}</h2>
+      <div class="date-bloc">
+        <h3>{{ t.secrete }}</h3>
+        <p class="grand"><span id="secrete-date"></span> <small id="secrete-dans"></small></p>
+        <p id="secrete-texte"></p>
+        <a class="lien" id="agenda" download="duo.ics">{{ t.agenda }}</a>
+      </div>
+      <div class="date-bloc">
+        <h3 id="jalon-titre"></h3>
+        <p class="grand"><span id="jalon-date"></span> <small id="jalon-dans"></small></p>
+        <p id="jalon-texte"></p>
+      </div>
+    </section>
+
+    <section class="idees">
+      <h2>{{ t.idees_titre }}</h2>
+      <p>{{ t.idees_lead }}</p>
+      <div class="bascule" role="group" aria-label="{{ t.idees_titre }}">
+        <button type="button" data-ou="pres" aria-pressed="true">{{ t.pres }}</button>
+        <button type="button" data-ou="loin" aria-pressed="false">{{ t.loin }}</button>
+      </div>
+      {%- assign sortes = "sortie,geste,message,question" | split: "," %}
+      {%- for c in sortes %}
+      <article class="idee" data-cat="{{ c }}">
+        <h3>{{ t.cats[c] }}</h3>
+        <div class="contenu" aria-live="polite"><p class="idee-titre"></p><p class="idee-texte"></p></div>
+        <p class="idee-actions">
+          {%- if c == 'message' or c == 'question' %}
+          <a class="lien wa" target="_blank" rel="noopener">{{ t.whatsapp }}</a>
+          <button class="lien copier" type="button">{{ t.copier }}</button>
+          {%- endif %}
+          <button class="lien encore" type="button">{{ t.encore }}</button>
+        </p>
+      </article>
+      {%- endfor %}
+    </section>
+
+    <section class="calcul">
+      <h2>{{ t.score_titre }}</h2>
+      <p>{{ t.score_lead }}</p>
+      <ul id="ingredients"></ul>
+      <p class="petit">{{ t.jeu }}</p>
+      <button class="btn" type="button" id="recommencer">{{ t.recommencer }}</button>
+    </section>
+  </div>
+</main>
+
+<aside class="commerce">
+  <div>
+    <h2>{{ t.commerce_titre }}</h2>
+    <p>{{ t.commerce_texte }}</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/{{ site.whatsapp }}?text={{ t.commerce_message | url_encode | replace: '+', '%20' }}">{{ t.commerce_bouton }}</a>
+  </div>
+</aside>
+
+<script>const LANGUE = {{ page.lang | jsonify }}, ADRESSE = {{ t.url | prepend: site.url | jsonify }}, T = {{ t | jsonify }};</script>
+<script src="{{ base }}/duo.js"></script>
+</body>
+</html>
