@@ -2,7 +2,7 @@
 .vente .hero{background:#FFC629}
 .vente .langues a{color:var(--encre)}
 .accroche{max-width:1120px;margin:0 auto;padding:18px var(--marge) 0;display:grid;gap:28px;overflow:hidden}
-.vente .prix{font:400 46px/1.1 var(--titre);margin:20px 0 12px}
+.vente .prix-note{margin:6px 0 14px}
 .vente .btn+.btn{margin-top:10px}
 /* la couverture sort du bandeau par le bas */
 .accroche img{display:block;width:min(72%,330px);height:auto;aspect-ratio:640/735;object-fit:cover;object-position:top;margin:0 auto}

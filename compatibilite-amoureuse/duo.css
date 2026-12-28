@@ -91,7 +91,10 @@ button,input,select{font:inherit;color:inherit}
 .resultat .livret{margin-top:34px;padding-block:36px 34px;background:var(--encre);color:#fff}
 .livret p{margin-top:10px;max-width:48ch}
 .livret img{display:block;width:100%;height:auto;margin-top:22px}
-.livret .prix{font:400 38px/1.1 var(--titre);margin-top:20px}
+.prix{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px}
+.prix dt{font-weight:500;font-size:14.5px}
+.prix dd{font:400 clamp(27px,7.6vw,36px)/1.15 var(--titre)}
+.prix-note{font-size:14.5px}
 .livret .btn{margin-top:14px;background:#fff;color:var(--encre);border-color:#fff}
 .livret .note{font-size:14.5px}
 .livret .lien{margin-top:8px}

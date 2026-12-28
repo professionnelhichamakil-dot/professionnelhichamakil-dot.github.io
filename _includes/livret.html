@@ -38,7 +38,7 @@
     <div>
       <h1>{{ t.titre }}</h1>
       <p class="lead">{{ t.lead }}</p>
-      <p class="prix">{{ d.livret.prix }}</p>
+      {% include prix.html livret=d.livret %}
       <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
     </div>
     <img src="/livret-amoureux/{{ page.lang }}-1.webp" width="641" height="908" alt="{{ t.couverture }}">
@@ -65,7 +65,7 @@
     <div>
       <h2>{{ t.etapes_titre }}</h2>
       <ol class="etapes">{% for e in t.etapes %}<li>{{ e }}</li>{% endfor %}</ol>
-      <p class="prix">{{ d.livret.prix }}</p>
+      {% include prix.html livret=d.livret %}
       <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
       <a class="btn" href="{{ d.url }}">{{ t.essai }}</a>
       <p class="petit">{{ t.note }}</p>

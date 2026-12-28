@@ -3,7 +3,7 @@
 fr:
   url: /livret-amoureux/
   meta_title: "Livret amoureux personnalisé en PDF, à vos deux prénoms"
-  meta_description: "Un livret PDF de 16 pages créé avec vos prénoms et vos dates de naissance : portrait du duo, calendrier de dates secrètes, idées, bons à découper. 49 DH, commande par WhatsApp."
+  meta_description: "Un livret PDF de 16 pages créé avec vos prénoms et vos dates de naissance : portrait du duo, calendrier de dates secrètes, idées, bons à découper. 25 DH au Maroc, 25 € en Europe, 25 $ ailleurs."
   marque: "Le livret amoureux"
   titre: "Seize pages qui ne parlent que de vous deux"
   lead: "Un livret PDF créé avec vos prénoms et vos dates de naissance. À offrir sur le téléphone ou à imprimer."
@@ -27,14 +27,14 @@ fr:
   etapes_titre: "Comment commander"
   etapes:
     - "Écrivez-moi sur WhatsApp avec le bouton ci-dessous."
-    - "Donnez-moi vos deux prénoms, vos dates de naissance, la langue et votre dédicace."
+    - "Donnez-moi vos deux prénoms, vos dates de naissance, votre pays, la langue et votre dédicace."
     - "Nous convenons du règlement, puis je vous envoie le PDF sur WhatsApp."
   essai: "Essayer d'abord le test gratuit"
   note: "En français ou en arabe. Réservé aux 18 ans et plus. C'est un jeu : aucun calcul ne mesure l'amour."
 ar:
   url: /ar/livret-amoureux/
   meta_title: "كتيّب حب شخصي بصيغة PDF باسميكما"
-  meta_description: "كتيّب PDF من 16 صفحة يُنجز باسميكما وتاريخي ميلادكما: وصف الثنائي، وتقويم بتواريخ سرية، وأفكار، وقسائم للقص. 49 درهماً، والطلب عبر واتساب."
+  meta_description: "كتيّب PDF من 16 صفحة يُنجز باسميكما وتاريخي ميلادكما: وصف الثنائي، وتقويم بتواريخ سرية، وأفكار، وقسائم للقص. 25 درهماً في المغرب، و25 يورو في أوروبا، و25 دولاراً في باقي الدول."
   marque: "كتيّب الحب"
   titre: "ست عشرة صفحة عنكما وحدكما"
   lead: "كتيّب PDF يُنجز باسميكما وتاريخي ميلادكما. هدية على الهاتف أو للطباعة."
@@ -58,7 +58,7 @@ ar:
   etapes_titre: "طريقة الطلب"
   etapes:
     - "راسلاني على واتساب بالزر أدناه."
-    - "أرسلا الاسمين وتاريخي الميلاد واللغة ونص الإهداء."
+    - "أرسلا الاسمين وتاريخي الميلاد وبلد الإقامة واللغة ونص الإهداء."
     - "نتفق على طريقة الدفع، ثم أرسل إليكما ملف PDF عبر واتساب."
   essai: "تجربة الاختبار المجاني أولاً"
   note: "بالعربية أو بالفرنسية. مخصص لمن بلغ 18 سنة فما فوق. هذه لعبة: لا توجد عملية حسابية تقيس الحب."
