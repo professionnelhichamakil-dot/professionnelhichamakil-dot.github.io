@@ -88,6 +88,13 @@ button,input,select{font:inherit;color:inherit}
 .idee[data-cat=message] .idee-texte,.idee[data-cat=question] .idee-texte{font-size:20px;line-height:1.5;font-weight:400;margin-top:4px}
 .idee-actions{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:4px}
 
+.resultat .livret{margin-top:34px;padding-block:36px 34px;background:var(--encre);color:#fff}
+.livret p{margin-top:10px;max-width:48ch}
+.livret img{display:block;width:100%;height:auto;margin-top:22px}
+.livret .prix{font:400 38px/1.1 var(--titre);margin-top:20px}
+.livret .btn{margin-top:14px;background:#fff;color:var(--encre);border-color:#fff}
+.livret .note{font-size:14.5px}
+.livret :focus-visible{outline-color:#fff}
 .calcul{padding-top:34px!important;padding-bottom:48px!important}
 .calcul h2+p{margin-top:8px}
 .calcul ul{list-style:none;margin-top:18px;display:grid;gap:18px}
