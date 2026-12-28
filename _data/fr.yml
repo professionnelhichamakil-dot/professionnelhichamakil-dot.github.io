@@ -159,6 +159,11 @@ portfolio:
       text: "On écrit un nom, on choisit un look, et la carte se dessine en direct : 6 styles, photo ou logo, formats post et story, export en image HD et en vidéo animée. Disponible en français, arabe et anglais, sans serveur."
       link: /cartes-2027/
       open: "Créer une carte"
+    - title: "Livret amoureux personnalisé"
+      tag: "Application web · JavaScript · PDF"
+      text: "Deux prénoms et deux dates de naissance suffisent : un test de compatibilité gratuit donne un score, une date secrète et des idées pour le couple. Un livret PDF de 16 pages, créé sur mesure, prolonge l'expérience. En français et en arabe, avec un calcul fait dans le navigateur, sans envoi de données."
+      link: /livret-amoureux/
+      open: "Découvrir le livret"
     - title: "Kanban de pilotage (WFM)"
       tag: "Outil web · Organisation"
       text: "Tableau Kanban pour une équipe reporting : priorités P0/P1/P2, limite de travail en cours, export, sauvegarde automatique hors ligne."
