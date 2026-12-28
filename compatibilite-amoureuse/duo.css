@@ -91,10 +91,20 @@ button,input,select{font:inherit;color:inherit}
 .resultat .livret{margin-top:34px;padding-block:36px 34px;background:var(--encre);color:#fff}
 .livret p{margin-top:10px;max-width:48ch}
 .livret img{display:block;width:100%;height:auto;margin-top:22px}
-.prix{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px}
-.prix dt{font-weight:500;font-size:14.5px}
-.prix dd{font:400 clamp(27px,7.6vw,36px)/1.15 var(--titre)}
-.prix-note{font-size:14.5px}
+.tarif{margin-top:22px}
+.tarif fieldset{min-width:0}
+.tarif legend{padding:0;font-weight:600;margin-bottom:10px}
+.pays{display:grid;grid-template-columns:repeat(3,1fr);max-width:420px;border:2px solid;border-radius:6px}
+.pays label{position:relative;cursor:pointer}
+.pays label+label{border-inline-start:2px solid}
+.pays input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pays span{display:grid;place-items:center;min-height:48px;padding:4px 6px;text-align:center;font-weight:600;font-size:15px;line-height:1.2}
+.pays input:checked+span{background:var(--encre);color:#fff}
+.pays input:focus-visible+span{outline:3px solid;outline-offset:4px}
+.prix{font:400 46px/1.1 var(--titre)}
+.tarif .prix{margin:16px 0 12px}
+.tarif .prix:empty{display:none}
+.livret .pays input:checked+span{background:#fff;color:var(--encre)}
 .livret .btn{margin-top:14px;background:#fff;color:var(--encre);border-color:#fff}
 .livret .note{font-size:14.5px}
 .livret .lien{margin-top:8px}

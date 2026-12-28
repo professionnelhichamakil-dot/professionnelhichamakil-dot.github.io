@@ -1,6 +1,5 @@
 {%- assign t = site.data.livret[page.lang] -%}
 {%- assign d = site.data.duo[page.lang] -%}
-{%- capture commande %}https://wa.me/{{ site.whatsapp }}?text={{ d.livret.message | url_encode | replace: '+', '%20' }}{% endcapture -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}" dir="{{ d.dir }}">
 <head>
@@ -38,8 +37,7 @@
     <div>
       <h1>{{ t.titre }}</h1>
       <p class="lead">{{ t.lead }}</p>
-      {% include prix.html livret=d.livret %}
-      <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
+      {% include prix.html livret=d.livret id="haut" %}
     </div>
     <img src="/livret-amoureux/{{ page.lang }}-1.webp" width="641" height="908" alt="{{ t.couverture }}">
   </div>
@@ -65,12 +63,12 @@
     <div>
       <h2>{{ t.etapes_titre }}</h2>
       <ol class="etapes">{% for e in t.etapes %}<li>{{ e }}</li>{% endfor %}</ol>
-      {% include prix.html livret=d.livret %}
-      <a class="btn plein" target="_blank" rel="noopener" href="{{ commande }}">{{ d.livret.bouton }}</a>
+      {% include prix.html livret=d.livret id="bas" %}
       <a class="btn" href="{{ d.url }}">{{ t.essai }}</a>
       <p class="petit">{{ t.note }}</p>
     </div>
   </section>
 </main>
+<script src="/compatibilite-amoureuse/prix.js"></script>
 </body>
 </html>
