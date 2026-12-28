@@ -70,11 +70,15 @@ fr:
     titre: "Votre duo, en 16 pages"
     texte: "Un livret PDF à vos prénoms : votre portrait, un calendrier de dates secrètes, douze idées inédites pour l'année, des questions, des bons à découper et votre dédicace. À lire sur le téléphone ou à imprimer."
     image: "Trois pages d'exemple : la couverture, le calendrier secret et les bons à découper"
-    prix: "49 DH"
+    prix:
+      - { ou: "Maroc", montant: "25 DH" }
+      - { ou: "Europe", montant: "25 €" }
+      - { ou: "Autres pays", montant: "25 $" }
+    prix_note: "Le prix dépend de votre pays de résidence."
     bouton: "Commander sur WhatsApp"
     voir: "Voir des pages du livret"
     note: "Je vous demande vos prénoms et vos dates par WhatsApp, puis je vous envoie le PDF. En français ou en arabe."
-    message: "Salam, je veux commander un livret de duo personnalisé."
+    message: "Salam, je veux commander un livret de duo personnalisé. Mon pays : "
   portraits:
     hh: ["Feu de cheminée", "Deux hivers. Dehors il fait froid, chez vous il fait bon : vous savez faire d'une soirée ordinaire un refuge.", "Vous êtes bien ensemble sans rien prévoir.", "À force de rester au chaud, on oublie de sortir. Une surprise dehors par mois suffit."]
     pp: ["Premiers bourgeons", "Deux printemps. Vous commencez mille choses avec le même enthousiasme, et la suivante vous attire déjà.", "Vous n'êtes jamais à court d'idées.", "Finissez un projet à deux avant d'en ouvrir un autre."]
@@ -197,11 +201,15 @@ ar:
     titre: "ثنائيكما في 16 صفحة"
     texte: "كتيّب PDF باسميكما: صفحة تصف ثنائيكما، وتقويم بتواريخ سرية، واثنتا عشرة فكرة جديدة للسنة، وأسئلة، وقسائم للقص، وإهداء بكلماتكما. للقراءة على الهاتف أو للطباعة."
     image: "ثلاث صفحات من المثال: الغلاف والتقويم السري والقسائم"
-    prix: "49 درهماً"
+    prix:
+      - { ou: "المغرب", montant: "25 درهماً" }
+      - { ou: "أوروبا", montant: "25 يورو" }
+      - { ou: "باقي الدول", montant: "25 دولاراً" }
+    prix_note: "يختلف السعر حسب بلد إقامتكما."
     bouton: "الطلب عبر واتساب"
     voir: "مشاهدة صفحات من الكتيّب"
     note: "أطلب منكما الاسمين والتاريخين عبر واتساب، ثم أرسل إليكما ملف PDF. بالعربية أو بالفرنسية."
-    message: "السلام، أريد طلب كتيّب شخصي لثنائي."
+    message: "السلام، أريد طلب كتيّب شخصي لثنائي. بلدي: "
   portraits:
     hh: ["نار المدفأة", "شتاءان. البرد في الخارج والدفء عندكما: تحوّلان مساءً عادياً إلى ملاذ.", "ترتاحان معاً دون أي تخطيط.", "كثرة الدفء تُنسيكما الخروج. مفاجأة واحدة خارج البيت كل شهر تكفي."]
     pp: ["أول البراعم", "ربيعان. تبدآن ألف مشروع بالحماس نفسه، والمشروع التالي يناديكما منذ الآن.", "لا تنفد أفكاركما أبداً.", "أكملا مشروعاً واحداً معاً قبل فتح مشروع آخر."]

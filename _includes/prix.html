@@ -1,0 +1,2 @@
+<dl class="prix">{% for p in include.livret.prix %}<div><dt>{{ p.ou }}</dt><dd>{{ p.montant }}</dd></div>{% endfor %}</dl>
+      <p class="prix-note">{{ include.livret.prix_note }}</p>
