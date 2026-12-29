@@ -1,0 +1,284 @@
+# Textes des 16 pages du livret PDF. {a} : prénom, {n} : nombre.
+# idees : douze mois, de janvier à décembre [titre, couple proche, couple à distance].
+fr:
+  titre: Notre livret
+  et: et
+  cree: Créé pour vous en
+  vide: 'Quelques mots, à la main :'
+  dedicace: Pour nous deux
+  portrait: Votre duo
+  saison_de: Sa saison
+  chiffre_de: Son chiffre
+  naissance: Jour de naissance
+  vecus: Jours vécus à ce jour
+  prochain: Prochain cap
+  jours: "{n} jours"
+  score: D'où vient votre score
+  score_note: 'C''est un jeu : aucun calcul ne mesure l''amour. Celui-ci donne simplement de bons prétextes.'
+  ecart: Entre vos deux naissances, il s'est écoulé {n} jours.
+  ecart0: Vos deux naissances ont eu lieu le même jour.
+  dates: Votre calendrier secret
+  dates_lead: Des dates calculées pour vous deux. La plupart ne figurent dans aucun agenda.
+  d_anniv: 'Anniversaire : {a}'
+  d_secret: Votre date secrète
+  d_secret_n: Le milieu entre vos deux anniversaires.
+  d_contre: Votre contre-date
+  d_contre_n: L'autre milieu, de l'autre côté de l'année.
+  d_jumeau: Votre second anniversaire commun
+  d_jumeau_n: À l'opposé de votre anniversaire, le même jour pour tous les deux.
+  d_cap: "{n} jours de vie : {a}"
+  d_duo: "{n} jours à deux"
+  d_duo_n: Vos deux vies additionnées.
+  d_couple: Anniversaire de votre histoire
+  d_ensemble: "{n} jours depuis le début"
+  mois: Douze mois, douze idées
+  mois_suite: Douze mois, douze idées (suite)
+  questions: Dix questions pour une soirée
+  questions_lead: Une chacun à son tour. On a le droit de passer, pas de répondre « je ne sais pas ».
+  messages: Cinq messages à recopier
+  messages_lead: Un par semaine, un jour où personne ne l'attend.
+  bons: Vos bons à découper
+  bons_lead: Valables toute l'année. À donner sans prévenir.
+  bon: Bon pour
+  semaine: Sept jours pour se surprendre
+  semaine_lead: Un petit geste par jour. Cochez, puis recommencez avec les vôtres.
+  jour: Jour {n}
+  souvenirs: À remplir ensemble
+  souvenirs_lead: Avec un vrai stylo.
+  fin: La suite s'écrit à deux.
+  fin_note: Livret personnalisé, créé sur hichamakil.ma
+  saisons:
+    h: 'L''hiver apporte au duo la chaleur de l''intérieur : la patience, le thé préparé sans qu''on le demande, les promesses tenues sans bruit.'
+    p: 'Le printemps apporte au duo les départs : l''envie d''essayer, les projets griffonnés sur un coin de table, la porte toujours entrouverte.'
+    e: 'L''été apporte au duo la lumière : le rire facile, les invitations de dernière minute, le don de rendre un mardi mémorable.'
+    a: 'L''automne apporte au duo la profondeur : le goût du détail, les souvenirs bien rangés, les conversations qui finissent tard.'
+  chiffres:
+  - 'L''élan : on commence, on verra bien.'
+  - 'L''écoute : rien ne se décide sans l''autre.'
+  - 'La parole : les histoires sont meilleures quand on les raconte.'
+  - 'Les fondations : ce qui est bien posé tient longtemps.'
+  - 'Le mouvement : l''itinéraire change, et c''est tant mieux.'
+  - 'Le foyer : tout le monde se sent vite chez soi.'
+  - 'Les questions : la curiosité ne dort jamais.'
+  - 'La ténacité : ce qui est commencé se termine.'
+  - 'La générosité : il y a toujours une place à table.'
+  idees:
+  - - La liste à deux mains
+    - Écrivez cinq envies chacun pour l'année, sans les montrer. Lisez-les à voix haute et entourez les deux plus folles.
+    - Écrivez cinq envies chacun pour l'année, puis lisez-les pendant un appel. Entourez les deux plus folles.
+  - - L'objet qui raconte
+    - Offrez un objet que vous possédez déjà, avec un papier qui explique son histoire.
+    - Envoyez la photo d'un objet que vous possédez et racontez son histoire dans un vocal.
+  - - La plante témoin
+    - Plantez une graine ensemble et donnez-lui un prénom. Elle aura droit à une photo par mois.
+    - Plantez la même graine, chacun chez soi, et comparez les photos chaque mois.
+  - - Le dictionnaire du duo
+    - Notez les mots que vous seuls comprenez, avec leur vraie définition. Visez vingt mots.
+    - Ouvrez une note partagée et ajoutez-y les mots que vous seuls comprenez. Visez vingt mots.
+  - - Le pique-nique à l'aveugle
+    - Chacun prépare la moitié du repas sans rien dire. On découvre tout sur la nappe.
+    - Commandez le repas de l'autre sans rien dire, puis mangez ensemble en appel.
+  - - La nuit la plus courte
+    - Autour du 21 juin, restez dehors jusqu'à la première étoile et choisissez-en une à vous.
+    - Autour du 21 juin, cherchez la même étoile pendant un appel et donnez-lui un nom.
+  - - Le film de trente secondes
+    - Filmez une seconde par jour pendant un mois. Trente secondes, et tout l'été est dedans.
+    - Filmez une seconde par jour, chacun de votre côté, puis mélangez les deux films à la fin du mois.
+  - - La carte à nous-mêmes
+    - Écrivez une carte postale à deux et envoyez-la à votre propre adresse.
+    - Envoyez-vous une carte postale le même jour. La première arrivée gagne.
+  - - La rentrée des curieux
+    - 'Apprenez ensemble une chose inutile et amusante : un tour de cartes, un pas de danse, un nœud.'
+    - Apprenez la même chose inutile, chacun de votre côté, et montrez le résultat en appel.
+  - - La playlist à l'envers
+    - Choisissez dix chansons qui racontent l'autre, pas vous. Écoutez-les sans commentaire avant la fin.
+    - Choisissez dix chansons qui racontent l'autre, pas vous. Écoutez-les au même moment, chacun chez soi.
+  - - Le musée de la maison
+    - Exposez dix objets de votre histoire sur une table, avec des étiquettes. Visite guidée obligatoire.
+    - Photographiez dix objets de votre histoire, écrivez leurs étiquettes et faites la visite en appel.
+  - - La cérémonie de l'année
+    - 'Décernez vos prix : meilleur fou rire, meilleur plat raté, meilleur détour.'
+    - 'Décernez vos prix en appel : meilleur fou rire, meilleur message, meilleures retrouvailles.'
+  qs:
+  - Quelle est la première chose que tu as remarquée chez moi ?
+  - Quel plat raconterait le mieux notre histoire ?
+  - Quel lieu voudrais-tu me montrer avant tous les autres ?
+  - Quelle petite dispute te fait rire aujourd'hui ?
+  - À quoi ressemblerait une journée parfaite, heure par heure ?
+  - Quel conseil donnerais-tu à notre duo d'il y a un an ?
+  - Quelle chanson devrait passer quand on entre quelque part ?
+  - Qu'est-ce que je ne te demande pas assez souvent ?
+  - Quel rêve n'as-tu encore raconté à personne ?
+  - Quelle tradition a-t-on envie d'inventer ?
+  ms:
+  - Je viens de passer devant un endroit qui va te plaire. Je te le montre bientôt.
+  - Rien d'urgent. Je voulais juste que ton téléphone sonne pour une bonne raison.
+  - Ce soir, c'est toi qui choisis tout. Même le dessert. Surtout le dessert.
+  - J'ai relu nos vieux messages. On était déjà drôles.
+  - 'Note la date d''aujourd''hui quelque part : je suis bien avec toi.'
+  bs:
+  - - une grasse matinée, petit-déjeuner compris
+    - un vocal de dix minutes au réveil
+  - - choisir le film, sans discussion
+  - - une heure sans téléphone
+    - une heure d'appel sans rien faire d'autre
+  - - une corvée faite à ta place
+    - une livraison surprise
+  - - un détour sans raison
+    - un appel sans raison
+  - - rejouer notre premier rendez-vous
+  js:
+  - Dire merci pour une chose précise.
+  - Changer une petite habitude du matin.
+  - Envoyer une vieille photo, sans légende.
+  - Poser une question de la page 11.
+  - Faire un compliment sur autre chose que l'apparence.
+  - Passer une heure sans écran, à deux ou au même moment.
+  - Choisir ensemble la prochaine date à fêter.
+  ss:
+  - Notre première phrase
+  - Le jour où tout a changé
+  - Notre plus grand fou rire
+  - Ce que les autres ne savent pas
+  - Dans dix ans, nous serons
+ar:
+  titre: كتيّبنا
+  et: و
+  cree: أُنجز لكما في
+  vide: 'بضع كلمات بخط اليد:'
+  dedicace: لنا نحن الاثنين
+  portrait: أنتما معاً
+  saison_de: الفصل
+  chiffre_de: الرقم
+  naissance: يوم الميلاد
+  vecus: عدد الأيام حتى اليوم
+  prochain: المحطة القادمة
+  jours: "{n} يوم"
+  score: من أين جاءت نسبتكما
+  score_note: 'هذه لعبة: لا توجد عملية حسابية تقيس الحب. إنها تمنحكما فقط مناسبات جميلة.'
+  ecart: 'عدد الأيام بين ميلاديكما: {n}.'
+  ecart0: وُلدتما في اليوم نفسه.
+  dates: تقويمكما السري
+  dates_lead: تواريخ محسوبة لكما أنتما الاثنين. معظمها لا يظهر في أي تقويم.
+  d_anniv: عيد ميلاد {a}
+  d_secret: تاريخكما السري
+  d_secret_n: منتصف المسافة بين عيدي ميلادكما.
+  d_contre: التاريخ المقابل
+  d_contre_n: المنتصف الآخر، في الجهة الأخرى من السنة.
+  d_jumeau: عيدكما الثاني المشترك
+  d_jumeau_n: في الجهة المقابلة من عيد ميلادكما، في اليوم نفسه لكليكما.
+  d_cap: "{n} يوم في حياة {a}"
+  d_duo: "{n} يوم لكما معاً"
+  d_duo_n: مجموع أيام حياتكما.
+  d_couple: ذكرى بداية قصتكما
+  d_ensemble: "{n} يوم منذ البداية"
+  mois: اثنا عشر شهراً، اثنتا عشرة فكرة
+  mois_suite: اثنا عشر شهراً، اثنتا عشرة فكرة (تتمة)
+  questions: عشرة أسئلة لسهرة واحدة
+  questions_lead: سؤال لكل واحد بالتناوب. يمكن تجاوز السؤال، لكن جواب «لا أعرف» ممنوع.
+  messages: خمس رسائل جاهزة للنسخ
+  messages_lead: رسالة كل أسبوع، في يوم لا ينتظرها فيه أحد.
+  bons: قسائم للقص
+  bons_lead: صالحة طوال السنة. تُقدَّم دون سابق إنذار.
+  bon: قسيمة
+  semaine: سبعة أيام من المفاجآت
+  semaine_lead: لفتة صغيرة كل يوم. ضعا علامة أمام كل يوم، ثم ابتكرا أفكاركما الخاصة.
+  jour: اليوم {n}
+  souvenirs: صفحة نملؤها معاً
+  souvenirs_lead: بقلم حقيقي.
+  fin: البقية نكتبها معاً.
+  fin_note: كتيّب شخصي، أُنجز على hichamakil.ma
+  saisons:
+    h: 'يحمل الشتاء إلى الثنائي دفء البيت: الصبر، والشاي الذي يُحضَّر قبل أن يُطلب، والوعود التي تُنفَّذ بهدوء.'
+    p: 'يحمل الربيع إلى الثنائي روح البدايات: الرغبة في التجربة، والمشاريع المكتوبة على طرف ورقة، والباب الذي يبقى موارباً.'
+    e: 'يحمل الصيف إلى الثنائي الضوء: الضحكة السهلة، والدعوات في آخر لحظة، والقدرة على جعل يوم عادي يوماً لا يُنسى.'
+    a: 'يحمل الخريف إلى الثنائي العمق: حب التفاصيل، والذكريات المرتبة بعناية، والأحاديث التي تمتد إلى وقت متأخر.'
+  chiffres:
+  - 'الانطلاق: نبدأ أولاً، ثم نرى.'
+  - 'الإصغاء: لا قرار دون الطرف الآخر.'
+  - 'الكلام: القصص أجمل حين تُروى.'
+  - 'الأساس: ما يُبنى جيداً يدوم طويلاً.'
+  - 'الحركة: يتغير الطريق، وهذا أفضل.'
+  - 'البيت: الجميع يشعر سريعاً بأنه في بيته.'
+  - 'الأسئلة: الفضول لا ينام أبداً.'
+  - 'المثابرة: ما بدأ يكتمل.'
+  - 'الكرم: هناك دائماً مكان إضافي حول المائدة.'
+  idees:
+  - - قائمة بأربع أيادٍ
+    - يكتب كل واحد خمس أمنيات للسنة دون أن يُظهرها. اقرآها بصوت عالٍ وضعا دائرة حول الأمنيتين الأكثر جنوناً.
+    - يكتب كل واحد خمس أمنيات للسنة، ثم اقرآها أثناء مكالمة. ضعا دائرة حول الأمنيتين الأكثر جنوناً.
+  - - شيء يحكي قصة
+    - هدية من أغراضك الخاصة، مع ورقة تروي قصتها.
+    - صورة لشيء من أغراضك الخاصة، مع تسجيل صوتي يروي قصته.
+  - - النبتة الشاهدة
+    - ازرعا بذرة معاً وأعطياها اسماً. لها الحق في صورة كل شهر.
+    - ازرعا البذرة نفسها، كل واحد في بيته، وقارنا الصور كل شهر.
+  - - قاموس الثنائي
+    - 'دوّنا الكلمات التي لا يفهمها أحد غيركما، مع تعريفها الحقيقي. الهدف: عشرون كلمة.'
+    - 'افتحا ملاحظة مشتركة وأضيفا إليها الكلمات التي لا يفهمها أحد غيركما. الهدف: عشرون كلمة.'
+  - - نزهة المفاجآت
+    - يحضّر كل واحد نصف الطعام دون أن يقول شيئاً. تكتشفان كل شيء عند الجلوس.
+    - يطلب كل واحد وجبة للآخر دون أن يقول شيئاً، ثم كُلا معاً أثناء مكالمة.
+  - - أقصر ليلة في السنة
+    - في حدود 21 يونيو، ابقيا في الخارج حتى ظهور أول نجمة واختارا نجمة لكما.
+    - في حدود 21 يونيو، ابحثا عن النجمة نفسها أثناء مكالمة وأعطياها اسماً.
+  - - فيلم من ثلاثين ثانية
+    - صوّرا ثانية واحدة كل يوم لمدة شهر. ثلاثون ثانية تختصر الصيف كله.
+    - يصوّر كل واحد ثانية واحدة كل يوم، ثم امزجا الفيلمين في نهاية الشهر.
+  - - بطاقة إلى أنفسنا
+    - اكتبا بطاقة بريدية معاً وأرسلاها إلى عنوانكما.
+    - يرسل كل واحد بطاقة بريدية إلى الآخر في اليوم نفسه. البطاقة التي تصل أولاً تفوز.
+  - - موسم الفضوليين
+    - 'تعلّما معاً شيئاً مسلياً بلا فائدة: خدعة بأوراق اللعب، أو خطوة رقص، أو عقدة حبل.'
+    - يتعلم كل واحد الشيء المسلي نفسه في بيته، ثم أظهرا النتيجة أثناء مكالمة.
+  - - قائمة أغانٍ معكوسة
+    - يختار كل واحد عشر أغانٍ تحكي عن الآخر. استمعا إليها دون تعليق حتى النهاية.
+    - يختار كل واحد عشر أغانٍ تحكي عن الآخر. استمعا إليها في الوقت نفسه، كل واحد في بيته.
+  - - متحف البيت
+    - اعرضا عشرة أشياء من قصتكما على طاولة، مع بطاقات صغيرة. الجولة مع مرشد إجبارية.
+    - صوّرا عشرة أشياء من قصتكما، واكتبا بطاقة لكل منها، وقوما بالجولة أثناء مكالمة.
+  - - حفل جوائز السنة
+    - 'وزّعا جوائزكما: أفضل ضحكة، وأسوأ طبق، وأجمل طريق خاطئ.'
+    - 'وزّعا جوائزكما أثناء مكالمة: أفضل ضحكة، وأفضل رسالة، وأجمل لقاء.'
+  qs:
+  - ما أول شيء لفت انتباهك فيّ؟
+  - أي طبق يشبه قصتنا أكثر من غيره؟
+  - ما المكان الذي يستحق أن نزوره معاً قبل غيره؟
+  - أي خلاف صغير يُضحكك اليوم؟
+  - كيف يبدو يومنا المثالي ساعة بساعة؟
+  - ما النصيحة التي كنا نحتاج إليها قبل سنة؟
+  - أي أغنية يجب أن ترافق دخولنا إلى أي مكان؟
+  - ما السؤال الذي لا أطرحه عليك بما يكفي؟
+  - ما الحلم الذي لم يسمع به أحد منك بعد؟
+  - ما التقليد الذي نحب أن نبتكره معاً؟
+  ms:
+  - مررت قبل قليل بمكان سيعجبك. سنزوره معاً قريباً.
+  - لا شيء مستعجل. أردت فقط أن يرنّ هاتفك لسبب جميل.
+  - هذا المساء كل الاختيارات لك. حتى الحلوى. وخصوصاً الحلوى.
+  - أعدت قراءة رسائلنا القديمة. كنا مضحكين منذ البداية.
+  - 'تاريخ اليوم يستحق أن يُكتب: أنا بخير معك.'
+  bs:
+  - - صباح دون منبّه، والفطور جاهز
+    - تسجيل صوتي من عشر دقائق عند الاستيقاظ
+  - - اختيار الفيلم دون نقاش
+  - - ساعة كاملة دون هاتف
+    - ساعة مكالمة دون أي شيء آخر
+  - - مهمة منزلية ينجزها الآخر
+    - طلبية مفاجئة إلى البيت
+  - - جولة بلا سبب
+    - مكالمة بلا سبب
+  - - إعادة موعدنا الأول
+  js:
+  - كلمة شكر على شيء محدد.
+  - تغيير عادة صباحية صغيرة.
+  - إرسال صورة قديمة دون تعليق.
+  - طرح سؤال من الصفحة 11.
+  - مجاملة عن شيء آخر غير المظهر.
+  - ساعة دون شاشة، معاً أو في الوقت نفسه.
+  - اختيار التاريخ القادم الذي نحتفل به معاً.
+  ss:
+  - أول جملة بيننا
+  - اليوم الذي غيّر كل شيء
+  - أكبر ضحكة لنا
+  - ما لا يعرفه الآخرون
+  - بعد عشر سنوات سنكون

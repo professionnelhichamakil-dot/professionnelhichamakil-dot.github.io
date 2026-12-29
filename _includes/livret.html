@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ t.meta_title }}</title>
-<meta name="description" content="{{ t.meta_description }}">
+<meta name="description" content="{% if site.data.livret.gratuit %}{{ t.creer.meta_description }}{% else %}{{ t.meta_description }}{% endif %}">
 <link rel="canonical" href="{{ site.url }}{{ t.url }}">
 <link rel="alternate" hreflang="fr" href="{{ site.url }}{{ site.data.livret.fr.url }}">
 <link rel="alternate" hreflang="ar" href="{{ site.url }}{{ site.data.livret.ar.url }}">
@@ -23,6 +23,7 @@
 <link rel="icon" href="/compatibilite-amoureuse/icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/compatibilite-amoureuse/duo.css">
 <link rel="stylesheet" href="/livret-amoureux/livret.css">
+{% if site.data.livret.gratuit %}<link rel="stylesheet" href="/livret-amoureux/feuilles.css">{% endif %}
 </head>
 <body class="vente">
 <div class="hero">
@@ -37,7 +38,7 @@
     <div>
       <h1>{{ t.titre }}</h1>
       <p class="lead">{{ t.lead }}</p>
-      {% include prix.html livret=d.livret id="haut" %}
+      {% include prix.html livret=t.offre id="haut" %}
     </div>
     <img src="/livret-amoureux/{{ page.lang }}-1.webp" width="641" height="908" alt="{{ t.couverture }}">
   </div>
@@ -60,15 +61,26 @@
       <ul class="aussi">{% for a in t.aussi %}<li>{{ a }}</li>{% endfor %}</ul>
       <p>{{ t.distance }}</p>
     </div>
+    {%- if site.data.livret.gratuit %}
+    <div id="creer">{% include livret-creer.html %}</div>
+    {%- else %}
     <div>
       <h2>{{ t.etapes_titre }}</h2>
       <ol class="etapes">{% for e in t.etapes %}<li>{{ e }}</li>{% endfor %}</ol>
-      {% include prix.html livret=d.livret id="bas" %}
+      {% include prix.html livret=t.offre id="bas" %}
       <a class="btn" href="{{ d.url }}">{{ t.essai }}</a>
       <p class="petit">{{ t.note }}</p>
     </div>
+    {%- endif %}
   </section>
 </main>
+{%- if site.data.livret.gratuit %}
+<script>const LANGUE = {{ page.lang | jsonify }}, C = {{ t.creer | jsonify }}, E = { prenom: {{ d.err_prenom | jsonify }}, date: {{ d.err_date | jsonify }}, age: {{ d.err_age | jsonify }} },
+  DUO = { fr: {{ site.data.duo.fr | jsonify }}, ar: {{ site.data.duo.ar | jsonify }} }, PAGES = {{ site.data.livret_pages | jsonify }};</script>
+<script src="/compatibilite-amoureuse/moteur.js"></script>
+<script src="/livret-amoureux/livret.js"></script>
+{%- else %}
 <script src="/compatibilite-amoureuse/prix.js"></script>
+{%- endif %}
 </body>
 </html>

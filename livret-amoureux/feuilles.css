@@ -1,0 +1,79 @@
+/* Les 16 pages A5 du livret. Mises en page hors écran, puis dessinées en images par livret.js. */
+.feuilles{--ca:#FFC629;--cb:#F2542D;position:absolute;left:-9999px;top:0;width:148mm;pointer-events:none}
+.feuilles *{box-sizing:border-box}
+.feuilles i{font-style:normal}
+.feuilles ol,.feuilles ul{list-style:none;margin:0;padding:0}
+.feuilles .p{position:relative;width:148mm;height:210mm;padding:15mm 14mm 17mm;overflow:hidden;background:var(--papier);font-size:11.5pt;line-height:1.5;display:flex;flex-direction:column}
+.feuilles .p h2{font:400 27pt/1.05 var(--titre);text-wrap:balance}
+.feuilles[dir=rtl] .p h2{line-height:1.25}
+.feuilles .p h3{font:400 15.5pt/1.2 var(--titre)}
+.feuilles .p .chapo{margin-top:3mm;color:var(--doux);max-width:105mm}
+.feuilles .num{position:absolute;bottom:7mm;inset-inline-end:14mm;font-size:9pt;font-weight:500}
+.feuilles .fa{background:var(--ca)}
+.feuilles .fb{background:var(--cb)}
+.feuilles .nuit{background:var(--encre);color:#fff}
+.feuilles .fa .chapo,.feuilles .fb .chapo{color:var(--encre)}
+.feuilles .nuit .chapo{color:#D9D0EA}
+.feuilles .bas{margin-top:auto}
+.feuilles .couv{padding:12mm}
+.feuilles .couv canvas{display:block;width:124mm;height:136.4mm}
+.feuilles .couv h1{font:400 40pt/1 var(--titre);margin-top:auto}
+.feuilles .couv p{font-weight:500}
+.feuilles .mots{font-size:15pt;line-height:1.65;margin-top:9mm;white-space:pre-line;overflow-wrap:anywhere}
+.feuilles .lignes{margin-top:3mm}
+.feuilles .lignes i{display:block;height:11.5mm;border-bottom:.3mm solid #8D84A5}
+.feuilles .gros{font:400 60pt/1 var(--titre)}
+.feuilles .texte{font-size:15.5pt;line-height:1.5;margin-top:5mm}
+.feuilles .rond{position:absolute;width:78mm;height:78mm;border-radius:50%;top:82mm;inset-inline-end:-24mm;background:currentColor}
+.feuilles .fa .rond{background:var(--ca)}
+.feuilles .fb .rond{background:var(--cb);inset-inline:-24mm auto}
+.feuilles .fa .rond,.feuilles .fb .rond{mix-blend-mode:multiply}
+.feuilles .nuit .rond{width:58mm;height:58mm;top:0;inset-inline:0 auto;background:var(--ca)}
+.feuilles .nuit .rond+.rond{inset-inline-start:30mm;background:var(--cb);mix-blend-mode:multiply}
+.feuilles .duo-ronds{height:58mm;margin-block:auto;isolation:isolate}
+.feuilles .duo-ronds+.traits{margin-top:0}
+.feuilles .p>*:not(.rond):not(small):not(.num){position:relative}
+.feuilles .traits{margin-top:auto;display:grid;gap:5mm}
+.feuilles .traits dt{font-weight:600}
+.feuilles .nom{font:400 38pt/1.05 var(--titre);overflow-wrap:anywhere}
+.feuilles[dir=rtl] .nom{line-height:1.25}
+.feuilles .faits{margin-top:auto;display:grid;gap:3mm;border-top:.5mm solid;padding-top:5mm}
+.feuilles .faits div{display:flex;justify-content:space-between;gap:6mm}
+.feuilles .faits dd{font-weight:600;text-align:end}
+.feuilles .jauges{display:grid;gap:6mm;margin-top:8mm}
+.feuilles .jauges div{display:flex;justify-content:space-between;font-weight:600}
+.feuilles .jauges i{display:block;height:3mm;background:#DDD6E8;margin:1mm 0}
+.feuilles .jauges b{display:block;height:100%;background:var(--encre)}
+.feuilles .cal{margin-top:6mm;display:grid;gap:3.6mm;font-size:12.5pt;line-height:1.35}
+.feuilles .cal li{display:grid;grid-template-columns:41mm 1fr;gap:4mm;align-items:baseline}
+.feuilles .cal time{font:400 13pt/1.2 var(--titre)}
+.feuilles .cal small{display:block;color:inherit;font-size:10pt;line-height:1.35}
+.feuilles .cal .phare{background:var(--encre);color:#fff;margin-inline:-4mm;padding:2.5mm 4mm;border-radius:2mm}
+.feuilles .mois{margin-top:7mm;display:grid;gap:6.5mm;font-size:12.5pt;line-height:1.45}
+.feuilles .mois p:first-child{font-weight:500;color:var(--doux);font-size:11pt}
+.feuilles .mois p,.feuilles .qs span,.feuilles .texte,.feuilles .ms li{text-wrap:pretty}
+.feuilles .mois h3{margin:0 0 1mm}
+.feuilles .qs{margin-top:6mm;display:grid;gap:3.8mm;font-size:12.5pt;line-height:1.4}
+.feuilles .qs li{display:grid;grid-template-columns:9mm 1fr;align-items:baseline}
+.feuilles .qs b{font:400 14pt/1 var(--titre)}
+.feuilles .ms{margin-top:8mm;display:grid;gap:5mm}
+.feuilles .ms li{background:#fff;color:var(--encre);padding:4mm 5mm;border-radius:4mm;max-width:104mm;font-size:12pt;line-height:1.45}
+.feuilles .ms li:nth-child(even){margin-inline-start:auto}
+.feuilles .bs{margin-top:7mm;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;flex:1;border:.4mm dashed var(--encre)}
+.feuilles .bs li{padding:5mm;border:.2mm dashed var(--encre);display:flex;flex-direction:column}
+.feuilles .bs h3{font-size:16pt;line-height:1.15;margin-top:1mm;text-wrap:balance}
+.feuilles[dir=rtl] .bs h3{line-height:1.35}
+.feuilles .bs figure{isolation:isolate;margin:auto 0 0;height:11mm;position:relative}
+.feuilles .bs figure i{position:absolute;width:11mm;height:11mm;border-radius:50%;inset-inline-start:0;background:var(--ca)}
+.feuilles .bs figure i+i{inset-inline-start:5mm;background:var(--cb);mix-blend-mode:multiply}
+.feuilles .js{margin-top:8mm;display:grid;gap:5.4mm;font-size:12.5pt}
+.feuilles .js li{display:grid;grid-template-columns:9mm 1fr;gap:4mm;align-items:start}
+.feuilles .js i{width:8mm;height:8mm;border:.6mm solid;border-radius:50%;margin-top:1mm}
+.feuilles .js b{display:block;font-weight:600;font-size:10pt}
+.feuilles .ss{margin-top:7mm;flex:1;display:grid;grid-auto-rows:1fr}
+.feuilles .ss li{font-weight:600;border-bottom:.3mm solid #8D84A5;padding-top:3mm}
+.feuilles .dos{justify-content:center;text-align:center}
+.feuilles .dos .ronds{isolation:isolate;position:relative;height:44mm;width:66mm;margin:0 auto 10mm}
+.feuilles .dos .ronds i{position:absolute;width:42mm;height:42mm;border-radius:50%;background:var(--ca);left:0;top:0}
+.feuilles .dos .ronds i+i{left:22mm;background:var(--cb);mix-blend-mode:multiply}
+.feuilles .dos small{position:absolute;bottom:14mm;inset-inline:14mm;font-size:10pt}

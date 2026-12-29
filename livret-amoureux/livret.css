@@ -27,3 +27,21 @@
   .accroche .btn{max-width:360px}
   .contenu-livret{grid-template-columns:1fr 1fr;gap:72px}
 }
+/* Création du livret */
+#creer{min-width:0;scroll-margin-top:16px}
+#creer form .btn{margin-top:26px}
+#creer .qui{margin-top:22px}
+#creer .choix{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+#creer .choix .large,#creer .choix .petit{grid-column:1/-1}
+#creer .choix .petit{margin-top:6px}
+.qui textarea{display:block;width:100%;padding:12px 13px;font:inherit;font-size:17px;color:inherit;background:var(--champ);border:1.5px solid var(--trait);border-radius:6px;resize:vertical}
+.qui-couple legend{font:600 16px/1.4 var(--corps)}
+.qui-couple legend::before{content:none}
+.pret{margin-top:34px;padding-top:26px;border-top:2px solid}
+.pret h3{font:400 32px/1.15 var(--titre)}
+.pret h3:focus{outline:0}
+.pret .pages{padding:16px 0 14px;scroll-padding:0}
+.pret .pages li{flex-basis:min(52vw,210px)}
+.pret .btn+.btn{margin-top:10px}
+@media (min-width:900px){#creer .qui{display:block}#creer .choix{display:grid}}
+@media (max-width:420px){#creer .choix{grid-template-columns:1fr}}
