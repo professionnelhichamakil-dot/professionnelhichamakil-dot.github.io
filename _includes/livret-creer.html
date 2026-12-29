@@ -1,0 +1,39 @@
+{%- assign c = t.creer %}
+      <h2>{{ c.titre }}</h2>
+      <form id="creation" novalidate autocomplete="off">
+        {%- assign cles = "a,b,couple" | split: "," %}
+        {%- for k in cles %}
+        <fieldset class="qui qui-{{ k }}">
+          <legend>{% if k == 'a' %}{{ d.vous }}{% elsif k == 'b' %}{{ d.autre }}{% else %}{{ c.couple }}{% endif %}</legend>
+          {%- if k != 'couple' %}
+          <label class="nom"><span>{{ d.prenom }}</span>
+            <input type="text" id="nom-{{ k }}" maxlength="24" autocapitalize="words" spellcheck="false" dir="auto" aria-describedby="err-{{ k }}"></label>
+          {%- endif %}
+          <div class="date" role="group" aria-label="{% if k == 'couple' %}{{ c.couple }}{% else %}{{ d.naissance }}{% endif %}">
+            <label><span>{{ d.jour }}</span><input type="text" id="jour-{{ k }}" inputmode="numeric" maxlength="2" placeholder="14" aria-describedby="err-{{ k }}"></label>
+            <label><span>{{ d.mois }}</span><select id="mois-{{ k }}" aria-describedby="err-{{ k }}"><option value=""></option>
+              {%- for m in d.mois_noms %}<option value="{{ forloop.index }}">{{ m }}</option>{% endfor %}</select></label>
+            <label><span>{{ d.annee }}</span><input type="text" id="annee-{{ k }}" inputmode="numeric" maxlength="4" placeholder="{% if k == 'couple' %}2020{% else %}1995{% endif %}" aria-describedby="err-{{ k }}"></label>
+          </div>
+          <p class="erreur" id="err-{{ k }}" role="alert"></p>
+        </fieldset>
+        {%- endfor %}
+        <div class="qui choix">
+          <label><span>{{ c.situation }}</span><select id="ou"><option value="pres">{{ d.pres }}</option><option value="loin">{{ d.loin }}</option></select></label>
+          <label><span>{{ c.langue }}</span><select id="langue"><option value="fr"{% if page.lang == 'fr' %} selected{% endif %}>Français</option><option value="ar"{% if page.lang == 'ar' %} selected{% endif %}>العربية</option></select></label>
+          <label class="large"><span>{{ c.dedicace }}</span><textarea id="mot" maxlength="400" rows="4" dir="auto" aria-describedby="mot-aide"></textarea></label>
+          <p class="petit" id="mot-aide">{{ c.dedicace_aide }}</p>
+        </div>
+        <button class="btn plein" type="submit" id="lancer">{{ c.bouton }}</button>
+        <p class="petit etat" id="etat" role="status"></p>
+      </form>
+      <div class="pret" id="pret" hidden>
+        <h3 tabindex="-1" id="pret-titre">{{ c.pret }}</h3>
+        <ul class="pages" id="mes-pages" tabindex="0" aria-label="{{ c.pret }}"></ul>
+        <a class="btn plein" id="telecharger" download="{{ c.fichier }}">{{ c.telecharger }}</a>
+        <button class="btn" type="button" id="partager" hidden>{{ c.partager }}</button>
+        <p class="petit">{{ c.secours }}</p>
+      </div>
+      <p class="petit">{{ d.prive }}</p>
+      <p class="petit">{{ d.jeu }}</p>
+    

@@ -1,5 +1,9 @@
 # Page de vente du livret : /livret-amoureux/ et /ar/livret-amoureux/
-# Le prix et le message WhatsApp viennent du bloc « livret » de _data/duo.yml.
+# Le bloc « offre » sert aussi à l'encadré de la page de compatibilité.
+# true : gratuit, chacun crée son PDF sur la page.
+# false : le formulaire disparaît ; le choix du pays, le prix et la commande WhatsApp reviennent.
+gratuit: true
+
 fr:
   url: /livret-amoureux/
   meta_title: "Livret amoureux personnalisé en PDF, à vos deux prénoms"
@@ -29,8 +33,43 @@ fr:
     - "Choisissez votre pays ci-dessous, puis écrivez-moi sur WhatsApp."
     - "Donnez-moi vos deux prénoms, vos dates de naissance, la langue et votre dédicace."
     - "Nous convenons du règlement, puis je vous envoie le PDF sur WhatsApp."
+  # Création en ligne, affichée quand « gratuit » vaut true
+  creer:
+    meta_description: "Créez gratuitement votre livret PDF de 16 pages avec vos prénoms et vos dates de naissance : portrait du duo, calendrier de dates secrètes, idées, bons à découper. Sans inscription."
+    titre: "Créez votre livret"
+    situation: "Votre situation"
+    langue: "Langue du livret"
+    couple: "Date de rencontre ou de mariage (facultatif)"
+    dedicace: "Votre dédicace (facultatif)"
+    dedicace_aide: "Sans dédicace, la page 2 a des lignes à remplir à la main."
+    bouton: "Créer le PDF"
+    en_cours: "Création de la page {n} sur 16…"
+    pret: "Votre livret est prêt"
+    telecharger: "Télécharger le PDF"
+    partager: "Partager"
+    secours: "Si rien ne se télécharge, ouvrez cette page dans Chrome ou Safari : certaines applications bloquent les fichiers."
+    erreur: "Le livret n'a pas pu être créé. Fermez d'autres onglets, puis réessayez."
+    fichier: "livret-amoureux.pdf"
   essai: "Essayer d'abord le test gratuit"
   note: "En français ou en arabe. Réservé aux 18 ans et plus. C'est un jeu : aucun calcul ne mesure l'amour."
+  # Prix, boutons et encadré de la page de compatibilité
+  offre:
+    titre: "Votre duo, en 16 pages"
+    texte: "Un livret PDF à vos prénoms : votre portrait, un calendrier de dates secrètes, douze idées inédites pour l'année, des questions, des bons à découper et votre dédicace. À lire sur le téléphone ou à imprimer."
+    image: "Trois pages d'exemple : la couverture, le calendrier secret et les bons à découper"
+    prix:
+      - { ou: "Maroc", montant: "25 DH" }
+      - { ou: "Europe", montant: "25 €" }
+      - { ou: "Autre pays", montant: "25 $" }
+    pays: "Choisissez votre pays pour voir le prix"
+    gratuit: "Gratuit pour le moment"
+    gratuit_bouton: "Créer notre livret"
+    gratuit_note: "Vos prénoms et vos dates sont déjà remplis. Livret en français ou en arabe."
+    bouton: "Commander sur WhatsApp"
+    voir: "Voir des pages du livret"
+    note: "Je vous demande vos prénoms et vos dates par WhatsApp, puis je vous envoie le PDF. En français ou en arabe."
+    message: "Salam, je veux commander un livret de duo personnalisé. Mon pays :"
+
 ar:
   url: /ar/livret-amoureux/
   meta_title: "كتيّب حب شخصي بصيغة PDF باسميكما"
@@ -60,5 +99,38 @@ ar:
     - "اختارا بلدكما أدناه، ثم راسلاني على واتساب."
     - "أرسلا الاسمين وتاريخي الميلاد واللغة ونص الإهداء."
     - "نتفق على طريقة الدفع، ثم أرسل إليكما ملف PDF عبر واتساب."
+  creer:
+    meta_description: "أنشئا مجاناً كتيّبكما بصيغة PDF من 16 صفحة بالاسمين وتاريخي الميلاد: وصف الثنائي، وتقويم بتواريخ سرية، وأفكار، وقسائم للقص. دون تسجيل."
+    titre: "أنشئا كتيّبكما"
+    situation: "وضعكما"
+    langue: "لغة الكتيّب"
+    couple: "تاريخ التعارف أو الزواج (اختياري)"
+    dedicace: "الإهداء (اختياري)"
+    dedicace_aide: "دون إهداء، تتضمن الصفحة 2 أسطراً للكتابة بخط اليد."
+    bouton: "إنشاء ملف PDF"
+    en_cours: "جارٍ إنشاء الصفحة {n} من 16…"
+    pret: "كتيّبكما جاهز"
+    telecharger: "تنزيل ملف PDF"
+    partager: "مشاركة"
+    secours: "إذا لم يبدأ التنزيل، فافتحا هذه الصفحة في Chrome أو Safari: بعض التطبيقات تمنع الملفات."
+    erreur: "تعذّر إنشاء الكتيّب. المرجو إغلاق نوافذ أخرى ثم إعادة المحاولة."
+    fichier: "livret-amoureux.pdf"
   essai: "تجربة الاختبار المجاني أولاً"
   note: "بالعربية أو بالفرنسية. مخصص لمن بلغ 18 سنة فما فوق. هذه لعبة: لا توجد عملية حسابية تقيس الحب."
+  # Prix, boutons et encadré de la page de compatibilité
+  offre:
+    titre: "ثنائيكما في 16 صفحة"
+    texte: "كتيّب PDF باسميكما: صفحة تصف ثنائيكما، وتقويم بتواريخ سرية، واثنتا عشرة فكرة جديدة للسنة، وأسئلة، وقسائم للقص، وإهداء بكلماتكما. للقراءة على الهاتف أو للطباعة."
+    image: "ثلاث صفحات من المثال: الغلاف والتقويم السري والقسائم"
+    prix:
+      - { ou: "المغرب", montant: "25 درهماً" }
+      - { ou: "أوروبا", montant: "25 يورو" }
+      - { ou: "بلد آخر", montant: "25 دولاراً" }
+    pays: "اختيار البلد لمعرفة السعر"
+    gratuit: "مجاني حالياً"
+    gratuit_bouton: "إنشاء كتيّبنا"
+    gratuit_note: "الاسمان والتاريخان مكتوبان مسبقاً. الكتيّب متاح بالعربية أو بالفرنسية."
+    bouton: "الطلب عبر واتساب"
+    voir: "مشاهدة صفحات من الكتيّب"
+    note: "أطلب منكما الاسمين والتاريخين عبر واتساب، ثم أرسل إليكما ملف PDF. بالعربية أو بالفرنسية."
+    message: "السلام، أريد طلب كتيّب شخصي لثنائي. بلدي:"

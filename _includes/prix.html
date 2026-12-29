@@ -1,5 +1,11 @@
-{%- comment -%} Le prix n'apparaît qu'après le choix du pays (compatibilite-amoureuse/prix.js). {%- endcomment -%}
+{%- comment -%} Gratuit ou payant : voir « gratuit » dans _data/livret.yml. En payant, le prix n'apparaît qu'après le choix du pays (compatibilite-amoureuse/prix.js). {%- endcomment -%}
 {%- assign l = include.livret -%}
+{%- if site.data.livret.gratuit %}
+<div class="tarif">
+  <p class="prix">{{ l.gratuit }}</p>
+  <a class="btn plein" href="{{ site.data.livret[page.lang].url }}#creer">{{ l.gratuit_bouton }}</a>
+</div>
+{%- else %}
 <div class="tarif">
   <fieldset>
     <legend>{{ l.pays }}</legend>
@@ -14,3 +20,4 @@
   <a class="btn plein commander" target="_blank" rel="noopener" hidden>{{ l.bouton }}</a>
   <noscript><a class="btn plein" href="https://wa.me/{{ site.whatsapp }}">{{ l.bouton }}</a></noscript>
 </div>
+{%- endif %}

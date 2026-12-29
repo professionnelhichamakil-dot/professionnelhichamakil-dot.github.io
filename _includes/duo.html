@@ -1,4 +1,5 @@
 {%- assign t = site.data.duo[page.lang] -%}
+{%- assign offre = site.data.livret[page.lang].offre -%}
 {%- assign base = "/compatibilite-amoureuse" -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang }}" dir="{{ t.dir }}">
@@ -115,14 +116,18 @@
       {%- endfor %}
     </section>
 
-    {%- if t.livret %}
+    {%- if offre %}
     <section class="livret">
-      <h2>{{ t.livret.titre }}</h2>
-      <p>{{ t.livret.texte }}</p>
-      <img src="{{ base }}/livret-{{ page.lang }}.webp" width="1114" height="513" loading="lazy" alt="{{ t.livret.image }}">
-      {% include prix.html livret=t.livret id="a" %}
-      <a class="lien" href="{{ site.data.livret[page.lang].url }}">{{ t.livret.voir }}</a>
-      <p class="note">{{ t.livret.note }}</p>
+      <h2>{{ offre.titre }}</h2>
+      <p>{{ offre.texte }}</p>
+      <img src="{{ base }}/livret-{{ page.lang }}.webp" width="1114" height="513" loading="lazy" alt="{{ offre.image }}">
+      {% include prix.html livret=offre id="a" %}
+      {%- if site.data.livret.gratuit %}
+      <p class="note">{{ offre.gratuit_note }}</p>
+      {%- else %}
+      <a class="lien" href="{{ site.data.livret[page.lang].url }}">{{ offre.voir }}</a>
+      <p class="note">{{ offre.note }}</p>
+      {%- endif %}
     </section>
     {%- endif %}
 
@@ -145,7 +150,8 @@
 </aside>
 
 <script>const LANGUE = {{ page.lang | jsonify }}, ADRESSE = {{ t.url | prepend: site.url | jsonify }}, T = {{ t | jsonify }};</script>
+<script src="{{ base }}/moteur.js"></script>
 <script src="{{ base }}/duo.js"></script>
-{% if t.livret %}<script src="{{ base }}/prix.js"></script>{% endif %}
+{% if offre and site.data.livret.gratuit != true %}<script src="{{ base }}/prix.js"></script>{% endif %}
 </body>
 </html>

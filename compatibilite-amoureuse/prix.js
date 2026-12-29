@@ -1,6 +1,6 @@
 "use strict";
 /* Le prix et le bouton de commande n'apparaissent qu'une fois le pays choisi.
-   Les prix sont dans _data/duo.yml, bloc « livret ». */
+   Les prix sont dans _data/livret.yml, blocs « offre ». */
 (() => {
   const radios = [...document.querySelectorAll(".tarif input")];
   function choisir(i){
