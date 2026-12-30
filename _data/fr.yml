@@ -225,7 +225,7 @@ dashboard:
   periods: { "3": "3 mois", "6": "6 mois", "12": "12 mois" }
   site: "Site"
   all_sites: "Tous les sites"
-  sites: ["Rabat", "Casablanca", "Fès", "Tanger"]
+  sites: ["Site A", "Site B", "Site C", "Site D"]
   months: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
   kpi_calls: "Appels traités"
   kpi_sla: "Taux de service (80/20)"
